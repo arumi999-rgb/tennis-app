@@ -1,0 +1,159 @@
+{
+  "updated_at": "2026-12-05 17:48:51",
+  "mode": "test",
+  "count": 6,
+  "venues": [
+    {
+      "id": "jj-stadium",
+      "name": "진주종합경기장 테니스장 1번",
+      "region": "진주",
+      "category": "공공",
+      "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "테스트 모드로 정상 동작 확인"
+    },
+    {
+      "id": "jj-namgaram",
+      "name": "남가람체육공원 테니스장",
+      "region": "진주",
+      "category": "실내·사설",
+      "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "테스트 모드로 정상 동작 확인"
+    },
+    {
+      "id": "cw-city",
+      "name": "창원시립테니스장 (실내·실외)",
+      "region": "창원",
+      "category": "실내·사설",
+      "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "테스트 모드로 정상 동작 확인"
+    },
+    {
+      "id": "cw-315",
+      "name": "3·15 해양누리공원 테니스장",
+      "region": "창원",
+      "category": "공공",
+      "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "테스트 모드로 정상 동작 확인"
+    },
+    {
+      "id": "cw-denso",
+      "name": "덴소문화공원 테니스장",
+      "region": "창원",
+      "category": "공공",
+      "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "테스트 모드로 정상 동작 확인"
+    },
+    {
+      "id": "ha-sportsclub",
+      "name": "함안스포츠클럽 테니스",
+      "region": "함안",
+      "category": "동호회·클럽",
+      "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
+      "checked_at": "2026-12-05 17:48:51",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "19:00",
+          "period": "야간",
+          "open": true
+        }
+      ],
+      "note": "동호회·클럽 테스트 모드 정상 동작"
+    }
+  ]
+}

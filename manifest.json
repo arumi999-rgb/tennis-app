@@ -1,0 +1,18 @@
+{
+  "name": "경남 테니스 알리미",
+  "short_name": "경남테니스",
+  "description": "진주·창원·함안 공공·사설 테니스장 및 동호회 예약 현황 알리미",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8f6",
+  "theme_color": "#065f46",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
