@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 07:32:51",
+  "updated_at": "2026-12-06 07:55:11",
   "mode": "live",
   "count": 6,
   "venues": [
@@ -9,7 +9,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-06 07:32:23",
+      "checked_at": "2026-12-06 07:54:36",
       "status": "ok",
       "slots": [
         {
@@ -26,7 +26,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-06 07:32:24",
+      "checked_at": "2026-12-06 07:54:38",
       "status": "ok",
       "slots": [
         {
@@ -43,16 +43,16 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
-      "checked_at": "2026-12-06 07:32:34",
+      "checked_at": "2026-12-06 07:54:51",
       "status": "ok",
       "slots": [
         {
-          "time": "현황",
+          "time": "달력 확인 필요",
           "period": "전체",
-          "open": true
+          "open": false
         }
       ],
-      "note": "브라우저 접속 성공 · 예약 가능 표시 감지"
+      "note": "사이트 보안·달력 구조 때문에 시간표를 못 읽었어 (아래 버튼으로 직접 확인해 줘)"
     },
     {
       "id": "cw-315",
@@ -60,16 +60,16 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-06 07:32:42",
+      "checked_at": "2026-12-06 07:55:01",
       "status": "ok",
       "slots": [
         {
-          "time": "현황",
+          "time": "로그인 필요",
           "period": "전체",
-          "open": true
+          "open": false
         }
       ],
-      "note": "브라우저 접속 성공 · 예약 가능 표시 감지"
+      "note": "로그인·본인인증 후에만 시간표가 열리는 사이트야 (아래 버튼으로 바로 이동!)"
     },
     {
       "id": "cw-denso",
@@ -77,16 +77,16 @@
       "region": "창원",
       "category": "공공",
       "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
-      "checked_at": "2026-12-06 07:32:49",
+      "checked_at": "2026-12-06 07:55:09",
       "status": "ok",
       "slots": [
         {
-          "time": "현황",
+          "time": "달력 확인 필요",
           "period": "전체",
-          "open": true
+          "open": false
         }
       ],
-      "note": "브라우저 접속 성공 · 예약 가능 표시 감지"
+      "note": "사이트 보안·달력 구조 때문에 시간표를 못 읽었어 (아래 버튼으로 직접 확인해 줘)"
     },
     {
       "id": "ha-sportsclub",
@@ -94,7 +94,7 @@
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-06 07:32:51",
+      "checked_at": "2026-12-06 07:55:11",
       "status": "ok",
       "slots": [
         {
