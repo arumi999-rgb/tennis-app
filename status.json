@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 17:48:51",
-  "mode": "test",
+  "updated_at": "2026-12-06 07:20:03",
+  "mode": "live",
   "count": 6,
   "venues": [
     {
@@ -9,26 +9,16 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:19:54",
       "status": "ok",
       "slots": [
         {
-          "time": "09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "14:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "19:00",
-          "period": "야간",
+          "time": "현황",
+          "period": "전체",
           "open": true
         }
       ],
-      "note": "테스트 모드로 정상 동작 확인"
+      "note": "공식 페이지에서 예약 가능 표시 감지됨"
     },
     {
       "id": "jj-namgaram",
@@ -36,26 +26,16 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:19:56",
       "status": "ok",
       "slots": [
         {
-          "time": "09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "14:00",
-          "period": "오후",
+          "time": "현황",
+          "period": "전체",
           "open": false
-        },
-        {
-          "time": "19:00",
-          "period": "야간",
-          "open": true
         }
       ],
-      "note": "테스트 모드로 정상 동작 확인"
+      "note": "공식 페이지에서 마감 표시 감지됨"
     },
     {
       "id": "cw-city",
@@ -63,26 +43,16 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:19:57",
       "status": "ok",
       "slots": [
         {
-          "time": "09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "14:00",
-          "period": "오후",
+          "time": "현황",
+          "period": "전체",
           "open": false
-        },
-        {
-          "time": "19:00",
-          "period": "야간",
-          "open": true
         }
       ],
-      "note": "테스트 모드로 정상 동작 확인"
+      "note": "페이지 접속 성공 (로그인 또는 달력 클릭 필요)"
     },
     {
       "id": "cw-315",
@@ -90,26 +60,16 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:19:59",
       "status": "ok",
       "slots": [
         {
-          "time": "09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "14:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "19:00",
-          "period": "야간",
+          "time": "현황",
+          "period": "전체",
           "open": true
         }
       ],
-      "note": "테스트 모드로 정상 동작 확인"
+      "note": "공식 페이지에서 예약 가능 표시 감지됨"
     },
     {
       "id": "cw-denso",
@@ -117,26 +77,16 @@
       "region": "창원",
       "category": "공공",
       "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:20:01",
       "status": "ok",
       "slots": [
         {
-          "time": "09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "14:00",
-          "period": "오후",
+          "time": "현황",
+          "period": "전체",
           "open": false
-        },
-        {
-          "time": "19:00",
-          "period": "야간",
-          "open": true
         }
       ],
-      "note": "테스트 모드로 정상 동작 확인"
+      "note": "페이지 접속 성공 (로그인 또는 달력 클릭 필요)"
     },
     {
       "id": "ha-sportsclub",
@@ -144,16 +94,16 @@
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-05 17:48:51",
+      "checked_at": "2026-12-06 07:20:03",
       "status": "ok",
       "slots": [
         {
-          "time": "19:00",
-          "period": "야간",
+          "time": "모집확인",
+          "period": "전체",
           "open": true
         }
       ],
-      "note": "동호회·클럽 테스트 모드 정상 동작"
+      "note": "모집/일정 키워드 감지됨"
     }
   ]
 }
