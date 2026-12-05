@@ -1,7 +1,7 @@
 {
-  "app_name": "경남 테니스 알리미 수집기",
+  "app_name": "경남 테니스 알리미 수집기 (창원 정밀 업그레이드)",
   "target_regions": ["진주", "창원", "함안"],
-  "default_interval_minutes": 5,
+  "default_interval_minutes": 10,
   "sites": [
     {
       "id": "jj-stadium",
@@ -26,7 +26,7 @@
       "name": "창원시립테니스장 (실내·실외)",
       "region": "창원",
       "category": "실내·사설",
-      "adapter": "public_court",
+      "adapter": "changwon_precision",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
       "enabled": true
     },
@@ -35,7 +35,7 @@
       "name": "3·15 해양누리공원 테니스장",
       "region": "창원",
       "category": "공공",
-      "adapter": "public_court",
+      "adapter": "changwon_precision",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
       "enabled": true
     },
@@ -44,7 +44,7 @@
       "name": "덴소문화공원 테니스장",
       "region": "창원",
       "category": "공공",
-      "adapter": "public_court",
+      "adapter": "changwon_precision",
       "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
       "enabled": true
     },
