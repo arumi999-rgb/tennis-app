@@ -88,7 +88,7 @@
       <!-- TAB 1: HOME (LIVE STATUS) -->
       <section id="view-home" class="space-y-3">
         <!-- Info Banner -->
-        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-xs text-amber-900 flex items-start gap-2">
+        <div id="setup-info-banner" class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-xs text-amber-900 flex items-start gap-2">
           <i data-lucide="info" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
           <p class="leading-relaxed">
             <strong class="font-bold">3단계 알림·수집기 연결 완료!</strong> 아래 <strong>빈자리 알림</strong> 탭에서 2단계 <code>status.json</code> 주소나 파일을 연결하면 진짜 수집 데이터로 바뀌고, 빈자리 뜰 때 소리·진동 알림이 울려!
@@ -547,6 +547,8 @@
           const prevOpen = existing.slots.some(s => s.open);
           const nextOpen = newSlots.some(s => s.open);
           existing.slots = newSlots;
+          existing.slotsByDate = incoming.slots_by_date || {};
+          existing.collectorStatus = incoming.status || 'ok';
           if (incoming.note) existing.rule = incoming.note;
           if (!prevOpen && nextOpen && state.watchedIds.has(existing.id) && !openedWatched) {
             const firstOpen = newSlots.find(s => s.open);
@@ -722,12 +724,20 @@
       }
     }
 
+    function getVenueSlotsForDate(v) {
+      if (v.slotsByDate && Array.isArray(v.slotsByDate[state.date]) && v.slotsByDate[state.date].length) {
+        return v.slotsByDate[state.date];
+      }
+      return v.slots || [];
+    }
+
     function getFilteredVenues() {
       return state.venues.filter(v => {
         if (state.region !== '전체' && v.region !== state.region) return false;
         if (state.category !== '전체' && v.category !== state.category) return false;
-        const matchingSlots = v.slots.filter(s => state.timePeriod === '전체' || s.period === state.timePeriod);
-        if (state.onlyOpen && !matchingSlots.some(s => s.open)) return false;
+        const daySlots = getVenueSlotsForDate(v);
+        const matchingSlots = daySlots.filter(s => state.timePeriod === '전체' || s.period === state.timePeriod || s.period === '전체');
+        if (state.onlyOpen && !matchingSlots.some(s => s.open && !s.checkOnly)) return false;
         return true;
       });
     }
@@ -757,23 +767,30 @@
 
       list.innerHTML = filtered.map(v => {
         const isWatched = state.watchedIds.has(v.id);
-        const visibleSlots = v.slots.filter(s => state.timePeriod === '전체' || s.period === state.timePeriod);
-        const openCount = visibleSlots.filter(s => s.open).length;
+        const daySlots = getVenueSlotsForDate(v);
+        const visibleSlots = daySlots.filter(s => state.timePeriod === '전체' || s.period === state.timePeriod || s.period === '전체');
+        const isCheckOnly = v.collectorStatus === 'check_needed' || visibleSlots.some(s => s.checkOnly);
+        const openCount = visibleSlots.filter(s => s.open && !s.checkOnly).length;
 
         const catBadgeClass =
           v.category === '공공' ? 'bg-sky-50 text-sky-700 border-sky-200' :
           v.category === '실내·사설' ? 'bg-violet-50 text-violet-700 border-violet-200' :
           'bg-amber-50 text-amber-800 border-amber-200';
 
-        const slotsHtml = visibleSlots.map(s => `
-          <span class="px-2.5 py-1 rounded-xl text-[11px] font-bold border ${
-            s.open
-              ? 'bg-emerald-50 text-emerald-800 border-emerald-300'
-              : 'bg-slate-100 text-slate-400 border-slate-200 line-through'
-          }">
-            ${escapeHtml(s.time)} ${s.open ? '가능' : '마감'}
-          </span>
-        `).join('');
+        const slotsHtml = visibleSlots.map(s => {
+          if (s.checkOnly) {
+            return `<span class="px-2.5 py-1 rounded-xl text-[11px] font-bold border bg-amber-50 text-amber-800 border-amber-300">🔎 ${escapeHtml(s.time)}</span>`;
+          }
+          return `
+            <span class="px-2.5 py-1 rounded-xl text-[11px] font-bold border ${
+              s.open
+                ? 'bg-emerald-50 text-emerald-800 border-emerald-300'
+                : 'bg-slate-100 text-slate-400 border-slate-200 line-through'
+            }">
+              ${escapeHtml(s.time)} ${s.open ? '가능' : '마감'}
+            </span>
+          `;
+        }).join('');
 
         return `
           <article class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-200/90 space-y-2.5">
@@ -782,9 +799,11 @@
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-100 text-emerald-800">${escapeHtml(v.region)}</span>
                   <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border ${catBadgeClass}">${escapeHtml(v.category)}</span>
-                  ${openCount > 0
-                    ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-lime-200 text-emerald-950">빈자리 ${openCount}</span>`
-                    : `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-500">마감</span>`}
+                  ${isCheckOnly
+                    ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-100 text-amber-800">직접 확인</span>`
+                    : openCount > 0
+                      ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-lime-200 text-emerald-950">빈자리 ${openCount}</span>`
+                      : `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-500">마감</span>`}
                 </div>
                 <h3 class="text-sm font-extrabold text-slate-900 mt-1.5 leading-snug">${escapeHtml(v.name)}</h3>
                 <p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(v.operator)}</p>
@@ -904,6 +923,10 @@
     }
 
     function updateCollectorUI() {
+      const setupBanner = document.getElementById('setup-info-banner');
+      if (setupBanner) {
+        setupBanner.classList.toggle('hidden', Boolean(state.collectorUrl));
+      }
       const modeBadge = document.getElementById('mode-badge');
       const statusPill = document.getElementById('collector-status-pill');
       const urlInput = document.getElementById('collector-url-input');
