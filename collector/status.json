@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 07:24:54",
+  "updated_at": "2026-12-06 07:43:12",
   "mode": "test",
   "count": 6,
   "venues": [
@@ -9,7 +9,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {
@@ -36,7 +36,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {
@@ -63,31 +63,31 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {
-          "time": "08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00",
+          "time": "08:00~10:00",
           "period": "오전",
           "open": false
         },
         {
-          "time": "14:00",
+          "time": "10:00~12:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00~16:00",
           "period": "오후",
           "open": true
         },
         {
-          "time": "19:00",
+          "time": "19:00~21:00",
           "period": "야간",
-          "open": true
+          "open": false
         }
       ],
-      "note": "창원 정밀 로봇 테스트 정상 (실제 실행 시 브라우저로 시간표 추출)"
+      "note": "창원 시간표 정밀 로봇 테스트 정상"
     },
     {
       "id": "cw-315",
@@ -95,31 +95,31 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {
-          "time": "08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00",
+          "time": "08:00~10:00",
           "period": "오전",
           "open": false
         },
         {
-          "time": "14:00",
+          "time": "10:00~12:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00~16:00",
           "period": "오후",
           "open": true
         },
         {
-          "time": "19:00",
+          "time": "19:00~21:00",
           "period": "야간",
-          "open": true
+          "open": false
         }
       ],
-      "note": "창원 정밀 로봇 테스트 정상 (실제 실행 시 브라우저로 시간표 추출)"
+      "note": "창원 시간표 정밀 로봇 테스트 정상"
     },
     {
       "id": "cw-denso",
@@ -127,31 +127,31 @@
       "region": "창원",
       "category": "공공",
       "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {
-          "time": "08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00",
+          "time": "08:00~10:00",
           "period": "오전",
           "open": false
         },
         {
-          "time": "14:00",
+          "time": "10:00~12:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "14:00~16:00",
           "period": "오후",
           "open": true
         },
         {
-          "time": "19:00",
+          "time": "19:00~21:00",
           "period": "야간",
-          "open": true
+          "open": false
         }
       ],
-      "note": "창원 정밀 로봇 테스트 정상 (실제 실행 시 브라우저로 시간표 추출)"
+      "note": "창원 시간표 정밀 로봇 테스트 정상"
     },
     {
       "id": "ha-sportsclub",
@@ -159,7 +159,7 @@
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-06 07:24:54",
+      "checked_at": "2026-12-06 07:43:12",
       "status": "ok",
       "slots": [
         {

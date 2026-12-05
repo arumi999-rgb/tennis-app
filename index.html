@@ -805,7 +805,7 @@
 
             <div>
               <div class="flex items-center justify-between mb-1.5">
-                <span class="text-[10px] font-bold text-slate-400">${escapeHtml(state.date)} 시간대 (테스트 미리보기)</span>
+                <span class="text-[10px] font-bold text-slate-400">${escapeHtml(state.date)} 시간대 ${state.collectorUrl ? "(실시간 수집)" : "(테스트 미리보기)"}</span>
               </div>
               <div class="flex flex-wrap gap-1.5">${slotsHtml}</div>
             </div>
@@ -1224,8 +1224,28 @@
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     }
 
+    // Set default date to today (local)
+    (function initTodayAndAutoConnect() {
+      const d = new Date();
+      const pad = n => String(n).padStart(2, '0');
+      const todayStr = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+      state.date = todayStr;
+      const dateInput = document.getElementById('filter-date');
+      if (dateInput) dateInput.value = todayStr;
+
+      // Auto-connect to status.json in same folder when hosted on HTTPS
+      if (!state.collectorUrl && location.protocol === 'https:' && location.hostname.includes('github.io')) {
+        const autoUrl = new URL('./status.json', location.href).href;
+        state.collectorUrl = autoUrl;
+        saveState();
+      }
+    })();
+
     // Initial render
     renderAll();
+    if (state.collectorUrl && state.collectorUrl.startsWith('https://')) {
+      refreshNow(false);
+    }
   </script>
 </body>
 </html>
