@@ -107,11 +107,11 @@ def ask_gemini_vision(api_key, site_name, target_date_str, screenshot_b64, page_
     return json.loads(raw_text)
 
 def extract_changwon_table_slots(page):
-    """창원시설공단(sisulreserve.cwsisul.or.kr) 시간표 테이블('08:00 ~ 09:00 | 0 / 1팀 | 가능') 직접 추출"""
+    """창원시설공단·창원통합예약 시간표 테이블 직접 추출 (중첩 바깥 tr 제외로 09:00 오표시 버그 해결)"""
     rows = page.evaluate("""() => {
-        return Array.from(document.querySelectorAll('table tr')).map(tr =>
-            Array.from(tr.querySelectorAll('td, th')).map(td => (td.innerText || '').trim())
-        );
+        return Array.from(document.querySelectorAll('table tr'))
+            .filter(tr => !tr.querySelector('table'))
+            .map(tr => Array.from(tr.children).map(td => (td.innerText || '').trim()));
     }""")
     slots = []
     seen = set()
