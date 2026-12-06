@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:01:35",
+  "updated_at": "2026-12-06 13:25:34",
   "mode": "live",
   "count": 16,
   "venues": [
@@ -9,7 +9,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-06 11:56:48",
+      "checked_at": "2026-12-06 13:20:50",
       "status": "check_needed",
       "slots": [
         {
@@ -20,7 +20,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 2026년 12월 6일은 예약 가능 상태이나, 상세 시간표를 보려면 해당 날짜를 클릭해야 합니다."
+      "note": "🤖 AI 확인: 2026년 12월 6일은 예약 가능(16) 상태이나 구체적인 시간대별 표가 아직 표시되지 않아 세부 시간 확인이 필요합니다."
     },
     {
       "id": "jj-namgaram",
@@ -28,7 +28,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-06 11:57:05",
+      "checked_at": "2026-12-06 13:21:07",
       "status": "check_needed",
       "slots": [
         {
@@ -39,7 +39,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 2026년 12월 6일 남가람테니스장 야외3은 예약 가능 상태(8개 슬롯)이나 상세 시간표를 확인하기 위해 날짜 선택이 필요합니다."
+      "note": "🤖 AI 확인: 2026년 12월 6일은 예약 가능(8) 상태이며, 세부 시간표를 확인하려면 해당 날짜를 클릭해야 합니다."
     },
     {
       "id": "jj-namgaram-jg1",
@@ -47,7 +47,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC1/",
-      "checked_at": "2026-12-06 11:57:21",
+      "checked_at": "2026-12-06 13:21:23",
       "status": "check_needed",
       "slots": [
         {
@@ -58,7 +58,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 2026-12-06 날짜는 예약 가능 상태이나, 세부 시간표 화면으로 진입하기 위한 추가 클릭이나 본인인증 단계가 필요합니다."
+      "note": "🤖 AI 확인: 2026년 12월 6일은 예약 가능 상태이나 구체적인 시간표는 날짜를 클릭해야 확인할 수 있습니다."
     },
     {
       "id": "cw-city",
@@ -66,7 +66,7 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcf85648-f927-409a-8875-58ef6af1dd35",
-      "checked_at": "2026-12-06 11:57:44",
+      "checked_at": "2026-12-06 13:21:46",
       "status": "ok",
       "slots": [
         {
@@ -324,7 +324,7 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=3273b8a7-3d4a-478d-aa95-23718d6df2d1",
-      "checked_at": "2026-12-06 11:58:06",
+      "checked_at": "2026-12-06 13:22:08",
       "status": "ok",
       "slots": [
         {
@@ -582,7 +582,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcd9e3c5-dbb2-4ba9-a558-41cbbca0b58f",
-      "checked_at": "2026-12-06 11:58:28",
+      "checked_at": "2026-12-06 13:22:30",
       "status": "ok",
       "slots": [
         {
@@ -840,7 +840,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=e6fe699b-67e9-4ca9-8918-2382544df0e3",
-      "checked_at": "2026-12-06 11:58:51",
+      "checked_at": "2026-12-06 13:22:52",
       "status": "ok",
       "slots": [
         {
@@ -1098,7 +1098,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=60b42d3e-e24f-4827-b93b-987d2f25a9df",
-      "checked_at": "2026-12-06 11:59:13",
+      "checked_at": "2026-12-06 13:23:14",
       "status": "ok",
       "slots": [
         {
@@ -1356,7 +1356,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=ba9a69b4-e655-46b2-88c2-0205e21af9bd",
-      "checked_at": "2026-12-06 11:59:36",
+      "checked_at": "2026-12-06 13:23:37",
       "status": "ok",
       "slots": [
         {
@@ -1614,7 +1614,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=93f99160-30b0-4bd0-9eff-03d9f3a31b50",
-      "checked_at": "2026-12-06 11:59:58",
+      "checked_at": "2026-12-06 13:23:59",
       "status": "ok",
       "slots": [
         {
@@ -1872,7 +1872,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=55600505-63c8-4ea8-a756-8d8477beb5c5",
-      "checked_at": "2026-12-06 12:00:21",
+      "checked_at": "2026-12-06 13:24:21",
       "status": "ok",
       "slots": [
         {
@@ -1980,13 +1980,13 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000047&fcd=T116",
-      "checked_at": "2026-12-06 12:00:36",
+      "checked_at": "2026-12-06 13:24:36",
       "status": "ok",
       "slots": [
         {
           "time": "09:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~13:00",
@@ -2019,7 +2019,7 @@
           {
             "time": "09:00~11:00",
             "period": "오전",
-            "open": false
+            "open": true
           },
           {
             "time": "11:00~13:00",
@@ -2120,13 +2120,13 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-06 12:00:52",
+      "checked_at": "2026-12-06 13:24:51",
       "status": "ok",
       "slots": [
         {
           "time": "09:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~13:00",
@@ -2159,7 +2159,7 @@
           {
             "time": "09:00~11:00",
             "period": "오전",
-            "open": false
+            "open": true
           },
           {
             "time": "11:00~13:00",
@@ -2260,13 +2260,13 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000045&fcd=T109",
-      "checked_at": "2026-12-06 12:01:08",
+      "checked_at": "2026-12-06 13:25:06",
       "status": "ok",
       "slots": [
         {
           "time": "09:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~13:00",
@@ -2299,7 +2299,7 @@
           {
             "time": "09:00~11:00",
             "period": "오전",
-            "open": false
+            "open": true
           },
           {
             "time": "11:00~13:00",
@@ -2331,7 +2331,7 @@
           {
             "time": "09:00~11:00",
             "period": "오전",
-            "open": false
+            "open": true
           },
           {
             "time": "11:00~13:00",
@@ -2352,114 +2352,6 @@
             "time": "17:00~19:00",
             "period": "오후",
             "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "창원 통합예약 정밀 수집 완료 (2026-12-08 가능 2건 / 전체 6건)"
-    },
-    {
-      "id": "cw-denso-2",
-      "name": "우산동(덴소) 문화공원 2면 (무료)",
-      "region": "창원",
-      "category": "공공",
-      "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000046&fcd=T109",
-      "checked_at": "2026-12-06 12:01:22",
-      "status": "ok",
-      "slots": [
-        {
-          "time": "09:00~11:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "11:00~13:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "13:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~17:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "17:00~19:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "19:00~21:00",
-          "period": "야간",
-          "open": false
-        }
-      ],
-      "slots_by_date": {
-        "2026-12-07": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-08": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
           },
           {
             "time": "19:00~21:00",
@@ -2471,12 +2363,120 @@
       "note": "창원 통합예약 정밀 수집 완료 (2026-12-08 가능 3건 / 전체 6건)"
     },
     {
+      "id": "cw-denso-2",
+      "name": "우산동(덴소) 문화공원 2면 (무료)",
+      "region": "창원",
+      "category": "공공",
+      "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000046&fcd=T109",
+      "checked_at": "2026-12-06 13:25:21",
+      "status": "ok",
+      "slots": [
+        {
+          "time": "09:00~11:00",
+          "period": "오전",
+          "open": true
+        },
+        {
+          "time": "11:00~13:00",
+          "period": "오전",
+          "open": false
+        },
+        {
+          "time": "13:00~15:00",
+          "period": "오후",
+          "open": true
+        },
+        {
+          "time": "15:00~17:00",
+          "period": "오후",
+          "open": false
+        },
+        {
+          "time": "17:00~19:00",
+          "period": "오후",
+          "open": true
+        },
+        {
+          "time": "19:00~21:00",
+          "period": "야간",
+          "open": false
+        }
+      ],
+      "slots_by_date": {
+        "2026-12-07": [
+          {
+            "time": "09:00~11:00",
+            "period": "오전",
+            "open": true
+          },
+          {
+            "time": "11:00~13:00",
+            "period": "오전",
+            "open": false
+          },
+          {
+            "time": "13:00~15:00",
+            "period": "오후",
+            "open": true
+          },
+          {
+            "time": "15:00~17:00",
+            "period": "오후",
+            "open": false
+          },
+          {
+            "time": "17:00~19:00",
+            "period": "오후",
+            "open": true
+          },
+          {
+            "time": "19:00~21:00",
+            "period": "야간",
+            "open": false
+          }
+        ],
+        "2026-12-08": [
+          {
+            "time": "09:00~11:00",
+            "period": "오전",
+            "open": true
+          },
+          {
+            "time": "11:00~13:00",
+            "period": "오전",
+            "open": true
+          },
+          {
+            "time": "13:00~15:00",
+            "period": "오후",
+            "open": true
+          },
+          {
+            "time": "15:00~17:00",
+            "period": "오후",
+            "open": false
+          },
+          {
+            "time": "17:00~19:00",
+            "period": "오후",
+            "open": true
+          },
+          {
+            "time": "19:00~21:00",
+            "period": "야간",
+            "open": false
+          }
+        ]
+      },
+      "note": "창원 통합예약 정밀 수집 완료 (2026-12-08 가능 4건 / 전체 6건)"
+    },
+    {
       "id": "ha-sportsclub",
       "name": "함안스포츠클럽 테니스",
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-06 12:01:35",
+      "checked_at": "2026-12-06 13:25:34",
       "status": "check_needed",
       "slots": [
         {
@@ -2487,7 +2487,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 테니스장 예약 시간표가 보이지 않아 상세 확인이 필요합니다."
+      "note": "🤖 AI 확인: 테니스장 예약 시간표가 아직 확인되지 않아 상세 조회가 필요합니다."
     }
   ]
 }
