@@ -534,11 +534,7 @@
 
     function renderDateFilterBar() {
       const dates = getAvailableDatesList();
-      const pills = [
-        `<button type="button" data-action="set-date-filter" data-date="전체" class="px-2.5 py-1 rounded-lg text-[11px] shrink-0 transition ${
-          state.selectedDateFilter === '전체' ? 'font-extrabold bg-emerald-700 text-white shadow-sm' : 'font-bold bg-slate-100 text-slate-600'
-        }">전체 날짜</button>`
-      ];
+      const pills = [];
       dates.forEach(ds => {
         const label = formatDateWithKoreanDay(ds).replace(' · ', ' ');
         const active = state.selectedDateFilter === ds;
@@ -546,7 +542,17 @@
           active ? 'font-extrabold bg-emerald-700 text-white shadow-sm' : 'font-bold bg-slate-100 text-slate-600'
         }">${escapeHtml(label)}</button>`);
       });
-      return `<div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">${pills.join('')}</div>`;
+      const pickerVal = state.selectedDateFilter !== '전체' ? state.selectedDateFilter : D0;
+      return `
+        <div class="space-y-1.5">
+          <div class="flex items-center gap-1.5">
+            <input type="date" data-action="pick-custom-date" value="${escapeHtml(pickerVal)}" aria-label="원하는 날짜 직접 선택" class="flex-1 text-xs font-bold bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            <button type="button" data-action="set-date-filter" data-date="전체" class="px-2.5 py-1.5 rounded-xl text-[11px] shrink-0 transition ${
+              state.selectedDateFilter === '전체' ? 'font-extrabold bg-emerald-700 text-white' : 'font-bold bg-slate-100 text-slate-600'
+            }">전체 날짜</button>
+          </div>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">${pills.join('')}</div>
+        </div>`;
     }
 
     function getVenueTotalOpenSummary(v) {
@@ -571,7 +577,8 @@
           }
         });
       });
-      return { openCount, totalSlots, dateCount: entries.length, hasCheckOnly: hasCheckOnly && totalSlots === 0, firstOpenHint };
+      const noDataForPickedDate = state.selectedDateFilter !== '전체' && entries.length === 0;
+      return { openCount, totalSlots, dateCount: entries.length, hasCheckOnly: (hasCheckOnly && totalSlots === 0) || noDataForPickedDate, noDataForPickedDate, firstOpenHint };
     }
 
     function showToast(title, body, linkUrl) {
@@ -700,7 +707,14 @@
     function simulateRefresh(triggerAlerts = true) {
       let openedWatched = null;
       state.venues.forEach(v => {
-        const entries = getAllDateEntriesForVenue(v);
+        let entries = getAllDateEntriesForVenue(v);
+      if (state.selectedDateFilter !== '전체') {
+        const picked = entries.filter(e => e.date === state.selectedDateFilter);
+        const others = entries.filter(e => e.date !== state.selectedDateFilter);
+        entries = picked.length
+          ? [...picked, ...others]
+          : [{ date: state.selectedDateFilter, slots: [{ time: `${state.selectedDateFilter} 미수집 (공식 사이트에서 확인)`, period: '전체', open: false, checkOnly: true }] }, ...others];
+      }
         if (!entries.length || !entries[0].slots.length) return;
         const s = entries[0].slots[Math.floor(Math.random() * entries[0].slots.length)];
         if (s.checkOnly) return;
@@ -858,8 +872,10 @@
               v.category === '동호회·클럽' ? 'bg-amber-50 text-amber-800' :
               'bg-sky-50 text-sky-700';
 
-            const statusPill = sum.hasCheckOnly
-              ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-100 text-amber-800">직접 확인</span>`
+            const statusPill = sum.noDataForPickedDate
+              ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-600">날짜 미수집</span>`
+              : sum.hasCheckOnly
+                ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-100 text-amber-800">직접 확인</span>`
               : sum.openCount > 0
                 ? `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-lime-300 text-emerald-950">빈자리 ${sum.openCount}</span>`
                 : `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-500">마감</span>`;
@@ -1338,8 +1354,12 @@
     });
 
     document.addEventListener('change', e => {
-      if (e.target && e.target.dataset && e.target.dataset.action === 'toggle-only-open') {
+      if (!e.target || !e.target.dataset) return;
+      if (e.target.dataset.action === 'toggle-only-open') {
         state.onlyOpenFilter = e.target.checked;
+        renderAll();
+      } else if (e.target.dataset.action === 'pick-custom-date' && e.target.value) {
+        state.selectedDateFilter = e.target.value;
         renderAll();
       }
     });
