@@ -190,7 +190,9 @@ class AiVisionAdapter(BaseAdapter):
                 note="창원 단독선택 파서 + AI 눈 테스트 정상",
             )
 
-        is_changwon_sisul = "sisulreserve.cwsisul.or.kr" in self.config.get("url", "")
+        site_url = self.config.get("url", "")
+        is_changwon_sisul = "sisulreserve.cwsisul.or.kr" in site_url
+        is_changwon_booking = "changwon.go.kr/booking" in site_url
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
         if sync_playwright is None:
@@ -242,8 +244,48 @@ class AiVisionAdapter(BaseAdapter):
                             slots_by_date[ds] = dom_slots
                             open_cnt = sum(1 for s in dom_slots if s["open"])
                             final_note = f"창원시립 실내1코트 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                elif is_changwon_booking:
+                    # 창원시 일상플러스 통합예약 (3·15 해양누리공원, 우산동 문화공원):
+                    # 상세페이지에서 '예약하기' 버튼 클릭 -> 달력에서 날짜별 '예약가능' 버튼 클릭 -> 인라인 시간표 표 추출!
+                    page.goto(site_url, wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1500)
+                    try:
+                        res_btn = page.locator("a:has-text('예약하기'), button:has-text('예약하기')")
+                        if res_btn.count() > 0:
+                            res_btn.first.click(timeout=3500)
+                            page.wait_for_timeout(1800)
+                    except Exception:
+                        pass
+
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        day_str = str(target_date.day)
+                        # 달력 td 안에서 정확히 해당 날짜 숫자와 '예약가능' 버튼 클릭
+                        clicked_ok = page.evaluate("""(dayStr) => {
+                            const tds = Array.from(document.querySelectorAll('table td'));
+                            for (const td of tds) {
+                                const txt = (td.innerText || '').trim();
+                                const first = txt.split(/\s+/)[0];
+                                if (first !== dayStr) continue;
+                                const btn = Array.from(td.querySelectorAll('a, button')).find(el => (el.innerText || '').includes('예약가능'));
+                                if (btn) {
+                                    btn.click();
+                                    return true;
+                                }
+                            }
+                            return false;
+                        }""", day_str)
+                        if not clicked_ok:
+                            continue
+                        page.wait_for_timeout(1500)
+                        dom_slots = extract_changwon_table_slots(page)
+                        if dom_slots:
+                            slots_by_date[ds] = dom_slots
+                            open_cnt = sum(1 for s in dom_slots if s["open"])
+                            final_note = f"창원 통합예약 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
                 else:
-                    # 진주·창원 기타·함안: 기존 AI 눈 + 3일치 수집
+                    # 진주·함안: 기존 AI 눈 + 3일치 수집
                     page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
                     page.wait_for_timeout(1800)
 

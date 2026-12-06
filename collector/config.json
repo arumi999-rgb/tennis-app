@@ -1,5 +1,5 @@
 {
-  "app_name": "경남 테니스 알리미 (창원시립 전체 8코트 완전체)",
+  "app_name": "경남 테니스 알리미 (창원 12코트 + 진주 + 함안 통합)",
   "target_regions": ["진주", "창원", "함안"],
   "default_interval_minutes": 15,
   "sites": [
@@ -14,11 +14,20 @@
     },
     {
       "id": "jj-namgaram",
-      "name": "남가람체육공원 테니스장",
+      "name": "남가람테니스장 야외3",
       "region": "진주",
       "category": "실내·사설",
       "adapter": "ai_vision",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
+      "enabled": true
+    },
+    {
+      "id": "jj-namgaram-jg1",
+      "name": "남가람테니스장 정구1 (인조)",
+      "region": "진주",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC1/",
       "enabled": true
     },
     {
@@ -95,7 +104,16 @@
     },
     {
       "id": "cw-315",
-      "name": "3·15 해양누리공원 테니스장",
+      "name": "3·15 해양누리공원 코트 1 (무료)",
+      "region": "창원",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000047&fcd=T116",
+      "enabled": true
+    },
+    {
+      "id": "cw-315-2",
+      "name": "3·15 해양누리공원 코트 2 (무료)",
       "region": "창원",
       "category": "공공",
       "adapter": "ai_vision",
@@ -104,11 +122,20 @@
     },
     {
       "id": "cw-denso",
-      "name": "덴소문화공원 테니스장",
+      "name": "우산동(덴소) 문화공원 1면 (무료)",
       "region": "창원",
       "category": "공공",
       "adapter": "ai_vision",
-      "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
+      "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000045&fcd=T109",
+      "enabled": true
+    },
+    {
+      "id": "cw-denso-2",
+      "name": "우산동(덴소) 문화공원 2면 (무료)",
+      "region": "창원",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000046&fcd=T109",
       "enabled": true
     },
     {
