@@ -126,6 +126,37 @@ def ask_gemini_vision(api_key, site_name, today_str, screenshot_b64, page_text):
     raw_text = re.sub(r"^```json\s*|\s*```$", "", raw_text, flags=re.MULTILINE).strip()
     return json.loads(raw_text)
 
+def smart_click_day(page, day_num):
+    """일반 table 달력 + 창원시설공단 같은 React div/grid 달력 모두에서 날짜 칸 클릭"""
+    if click_calendar_day(page, day_num):
+        return True
+    try:
+        clicked = page.evaluate("""(dayStr) => {
+            const candidates = Array.from(document.querySelectorAll(
+                'button, a, td, [role="gridcell"], [class*="day"], [class*="date"], [class*="cal"] div, [class*="calendar"] div'
+            ));
+            for (const el of candidates) {
+                const rect = el.getBoundingClientRect();
+                if (rect.width < 16 || rect.height < 16 || rect.width > 220 || rect.height > 180) continue;
+                const txt = (el.innerText || '').trim();
+                if (!txt || txt.length > 40) continue;
+                const lines = txt.split(/\s+/);
+                if (lines[0] === dayStr || txt === dayStr) {
+                    const disabled = el.disabled || el.getAttribute('aria-disabled') === 'true' || /disabled|past|off/.test(el.className || '');
+                    if (disabled) continue;
+                    el.click();
+                    return true;
+                }
+            }
+            return false;
+        }""", str(day_num))
+        if clicked:
+            page.wait_for_timeout(2000)
+            return True
+    except Exception:
+        pass
+    return False
+
 class AiVisionAdapter(BaseAdapter):
     """Playwright로 화면을 찍고 Gemini AI 눈으로 시간표를 읽어 정리하는 어댑터"""
 
@@ -208,11 +239,11 @@ class AiVisionAdapter(BaseAdapter):
                     target_date = now + timedelta(days=offset)
                     ds = target_date.strftime("%Y-%m-%d")
                     if offset == 1:
-                        clicked = click_calendar_day(page, target_date.day)
+                        clicked = smart_click_day(page, target_date.day)
                         if not clicked:
                             break
                     else:
-                        click_calendar_day(page, target_date.day)
+                        smart_click_day(page, target_date.day)
 
                     shot_bytes = page.screenshot(type="jpeg", quality=72, full_page=True)
                     shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
