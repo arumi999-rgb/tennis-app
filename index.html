@@ -23,16 +23,61 @@
       to { opacity: 1; transform: translate(-50%, 0); }
     }
     .toast-enter { animation: slideDown 0.22s ease-out forwards; }
+    .app-bg {
+      background: radial-gradient(circle at 15% 0%, #e7f5ec 0%, #eef3f0 45%, #e2ebe5 100%);
+    }
+    .card-3d {
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.9) inset,
+        0 4px 10px -2px rgba(6, 78, 59, 0.08),
+        0 12px 24px -6px rgba(15, 23, 42, 0.10);
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease;
+    }
+    .card-3d:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.95) inset,
+        0 8px 16px -3px rgba(6, 78, 59, 0.12),
+        0 18px 30px -8px rgba(15, 23, 42, 0.14);
+    }
+    .card-3d:active {
+      transform: translateY(1px) scale(0.99);
+      box-shadow:
+        0 2px 6px -1px rgba(6, 78, 59, 0.10),
+        0 4px 10px -3px rgba(15, 23, 42, 0.08);
+    }
+    .hero-3d {
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.28) inset,
+        0 -2px 6px rgba(0, 0, 0, 0.18) inset,
+        0 14px 28px -8px rgba(6, 78, 59, 0.38);
+    }
+    .btn-3d {
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.35) inset,
+        0 3px 0 rgba(6, 78, 59, 0.28),
+        0 6px 12px -2px rgba(6, 78, 59, 0.22);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .btn-3d:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 rgba(6, 78, 59, 0.28), 0 2px 4px rgba(6, 78, 59, 0.18);
+    }
+    .dock-3d {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.9) inset, 0 -8px 24px -6px rgba(15, 23, 42, 0.12);
+    }
   </style>
 </head>
 <body class="text-slate-900 antialiased">
-  <div class="max-w-md mx-auto min-h-screen bg-[#f4f7f5] shadow-2xl flex flex-col relative pb-20">
+  <div class="max-w-md mx-auto min-h-screen app-bg shadow-2xl flex flex-col relative pb-24">
 
     <!-- Toast Container -->
     <div id="toast-container" class="fixed top-3 left-1/2 -translate-x-1/2 w-[92%] max-w-sm z-50 pointer-events-none space-y-2"></div>
 
     <!-- Slim Sticky Top Bar -->
-    <header class="bg-emerald-800 text-white px-3.5 py-2.5 sticky top-0 z-30 shadow-md">
+    <header class="bg-gradient-to-b from-emerald-800 to-emerald-900 text-white px-3.5 py-3 sticky top-0 z-30 shadow-[0_8px_20px_-6px_rgba(6,78,59,0.45)] border-b border-emerald-700/60">
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2 min-w-0">
           <div class="w-8 h-8 rounded-xl bg-lime-400 text-emerald-950 flex items-center justify-center font-extrabold text-base shrink-0">🎾</div>
@@ -258,7 +303,7 @@
     </main>
 
     <!-- Bottom Android Navigation Bar -->
-    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white border-t border-slate-200 px-2 py-1.5 grid grid-cols-4 z-40 shadow-[0_-4px_12px_rgba(0,0,0,0.04)]">
+    <nav class="fixed bottom-2 left-1/2 -translate-x-1/2 w-[94%] max-w-[420px] dock-3d border border-white/80 rounded-2xl px-2 py-1.5 grid grid-cols-4 z-40">
       <button type="button" data-tab="home" class="nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-emerald-700 font-bold">
         <i data-lucide="layout-grid" class="w-5 h-5"></i>
         <span class="text-[10px] mt-0.5">지역·코트</span>
@@ -817,7 +862,7 @@
             : `<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-white/20 text-white">전체 마감</span>`);
 
         return `
-          <button type="button" data-action="open-region" data-region="${escapeHtml(region)}" class="w-full text-left rounded-2xl overflow-hidden shadow-md border border-emerald-900/10 active:scale-[0.99] transition bg-white">
+          <button type="button" data-action="open-region" data-region="${escapeHtml(region)}" class="w-full text-left rounded-2xl overflow-hidden card-3d border border-white/90 bg-white">
             <div class="bg-gradient-to-r ${meta.accent} text-white px-4 py-3.5 flex items-center justify-between gap-2">
               <div class="flex items-center gap-2.5 min-w-0">
                 <span class="text-2xl leading-none">${meta.emoji}</span>
@@ -887,7 +932,7 @@
                 : `<div class="text-[11px] text-slate-400 truncate mt-1.5">수집된 날짜 전체 마감</div>`);
 
             return `
-              <div class="bg-white rounded-2xl p-3 shadow-sm border border-slate-200/90 flex flex-col justify-between gap-2 hover:border-emerald-400 transition">
+              <div class="bg-white rounded-2xl p-3 card-3d border border-slate-200/70 flex flex-col justify-between gap-2 hover:border-emerald-400">
                 <div>
                   <div class="flex items-center justify-between gap-1">
                     <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold ${catClass}">${escapeHtml(v.category)}</span>
@@ -1012,7 +1057,7 @@
           </div>
 
           <!-- Court Summary Header Card -->
-          <div class="bg-emerald-900 text-white rounded-2xl p-4 shadow-md space-y-2">
+          <div class="bg-gradient-to-br from-emerald-800 via-emerald-900 to-teal-950 text-white rounded-2xl p-4 hero-3d space-y-2 border border-emerald-700/50">
             <div class="flex items-center gap-1.5">
               <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-lime-400 text-emerald-950">${escapeHtml(v.region)}</span>
               <span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-800 text-emerald-100">${escapeHtml(v.category)}</span>
@@ -1021,7 +1066,7 @@
             <h2 class="text-base font-extrabold leading-snug">${escapeHtml(v.name)}</h2>
             ${v.rule ? `<p class="text-[11px] text-emerald-100/90 leading-relaxed">📌 ${escapeHtml(v.rule)}</p>` : ''}
             <div class="pt-1 flex gap-2">
-              <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-lime-400 hover:bg-lime-300 text-emerald-950 text-xs font-extrabold py-2.5 rounded-xl transition">
+              <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-1.5 bg-lime-400 hover:bg-lime-300 text-emerald-950 text-xs font-extrabold py-2.5 rounded-xl btn-3d">
                 <span>공식 사이트에서 바로 예약하기</span>
                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               </a>
@@ -1335,12 +1380,19 @@
         saveState();
         renderAll();
       } else if (action === 'delete-venue') {
+        const targetVenue = state.venues.find(v => v.id === id);
         state.venues = state.venues.filter(v => v.id !== id);
         state.watchedIds.delete(id);
         state.selectedCourtId = null;
         saveState();
         renderAll();
-        showToast('삭제 완료', '추가했던 사이트를 지웠어.');
+        if (targetVenue && state.ghToken) {
+          syncSiteToGithubConfig(targetVenue, 'delete').then(res => {
+            showToast(res.ok ? '폰·로봇 모두 삭제 완료' : '폰에서 삭제 완료', res.ok ? '깃허브 로봇 목록에서도 같이 지웠어.' : '추가했던 사이트를 지웠어.');
+          });
+        } else {
+          showToast('삭제 완료', '추가했던 사이트를 지웠어.');
+        }
       } else if (action === 'toggle-sched') {
         const found = state.schedules.find(s => s.id === id);
         if (found) found.done = !found.done;
