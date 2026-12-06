@@ -1,10 +1,14 @@
-name: 경남 테니스 AI 눈 자동 확인 로봇
+name: 경남·대구 테니스 1달치 자동 확인 로봇
 
 on:
   schedule:
-    # 15분마다 AI 눈으로 확인 (무료 한도 아끼기!)
-    - cron: "*/15 * * * *"
+    # 매 정시(1시간마다) 자동 실행 (1달치 42코트 수집 시간 고려)
+    - cron: "0 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: tennis-collector
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -12,6 +16,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,14 +24,14 @@ jobs:
           python-version: "3.11"
       - run: pip install -r collector/requirements.txt
       - run: playwright install chromium
-      - name: Gemini AI 눈으로 테니스장 확인
+      - name: 1달치 고속 병렬 수집 실행
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python collector/run_collector.py --out ../status.json
+        run: python collector/run_collector.py --workers 4 --out ../status.json
       - name: 결과 저장
         run: |
           git config user.name "tennis-bot"
           git config user.email "bot@users.noreply.github.com"
           git add status.json
-          git diff --staged --quiet || git commit -m "Update tennis status (Gemini AI Vision)"
+          git diff --staged --quiet || git commit -m "Update tennis status (1-month parallel)"
           git push
