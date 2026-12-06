@@ -173,6 +173,11 @@ class AiVisionAdapter(BaseAdapter):
     def fetch(self, test_mode=False):
         now = datetime.now(KST)
         today_str = now.strftime("%Y-%m-%d")
+        collect_days = int(self.config.get("collect_days", 30))
+        # 이번 달 남은 날짜(최대 collect_days) 목록 생성 (달력 페이지 이동 없이 고속 수집)
+        month_offsets = [i for i in range(collect_days) if (now + timedelta(days=i)).month == now.month]
+        if not month_offsets:
+            month_offsets = [0, 1, 2]
 
         if test_mode:
             return self.build_result(
@@ -230,23 +235,25 @@ class AiVisionAdapter(BaseAdapter):
                 page.on("response", on_response)
 
                 if is_changwon_sisul:
-                    # 창원시설공단은 두 날짜가 동시에 선택되면 시간표가 사라지므로
-                    # 날짜마다 페이지를 깨끗하게 새로 열어서 1개 날짜만 단독 선택!
-                    for offset in (0, 1, 2):
+                    # 창원시설공단 1달치 고속 수집: 1번 열고, 이전 날짜를 다시 눌러 해제한 뒤 다음 날짜 클릭!
+                    page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1500)
+                    prev_day = None
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
-                        page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
-                        page.wait_for_timeout(1600)
-
+                        if prev_day is not None:
+                            smart_click_day(page, prev_day)
+                            page.wait_for_timeout(300)
                         clicked = smart_click_day(page, target_date.day)
                         if not clicked:
+                            prev_day = None
                             continue
-
+                        prev_day = target_date.day
                         dom_slots = extract_changwon_table_slots(page)
                         if dom_slots:
                             slots_by_date[ds] = dom_slots
-                            open_cnt = sum(1 for s in dom_slots if s["open"])
-                            final_note = f"창원시립 실내1코트 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                            final_note = f"창원시립 1달치 정밀 수집 ({len(slots_by_date)}일 완료)"
                 elif is_changwon_booking:
                     # 창원시 일상플러스 통합예약 (3·15 해양누리공원, 우산동 문화공원):
                     # 상세페이지에서 '예약하기' 버튼 클릭 -> 달력에서 날짜별 '예약가능' 버튼 클릭 -> 인라인 시간표 표 추출!
@@ -260,7 +267,7 @@ class AiVisionAdapter(BaseAdapter):
                     except Exception:
                         pass
 
-                    for offset in (0, 1, 2):
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
                         day_str = str(target_date.day)
@@ -291,7 +298,7 @@ class AiVisionAdapter(BaseAdapter):
                     # 진주시 시설관리공단 (jjsiseol.or.kr): 달력 td 안의 '예약가능(N)' 클릭 -> 표에서 leaf tr 직접 추출!
                     page.goto(site_url, wait_until="networkidle", timeout=28000)
                     page.wait_for_timeout(1600)
-                    for offset in (0, 1, 2):
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
                         day_str = str(target_date.day)
@@ -318,7 +325,7 @@ class AiVisionAdapter(BaseAdapter):
                     # 서진주공공스포츠클럽 (남가람 7코트 + 신안동 3코트): DOM 표 먼저 빠르게 추출하고 비어있을 때만 AI 눈 사용
                     page.goto(site_url, wait_until="networkidle", timeout=28000)
                     page.wait_for_timeout(1600)
-                    for offset in (0, 1, 2):
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
                         clicked = smart_click_day(page, target_date.day)
@@ -329,7 +336,7 @@ class AiVisionAdapter(BaseAdapter):
                             slots_by_date[ds] = dom_slots
                             open_cnt = sum(1 for s in dom_slots if s["open"])
                             final_note = f"서진주스포츠클럽 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
-                        elif api_key and requests is not None:
+                        elif offset < 2 and api_key and requests is not None:
                             shot_bytes = page.screenshot(type="jpeg", quality=70, full_page=True)
                             shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
                             body_text = page.inner_text("body")
@@ -338,14 +345,13 @@ class AiVisionAdapter(BaseAdapter):
                                 slots_by_date[ds] = ai_res["slots"][:24]
                                 final_note = f"🤖 AI 확인 ({ds}): {ai_res.get('note') or '시간표 추출 완료'}"
                 elif is_daegu_dssiseol:
-                    # 대구 달성군시설관리공단 (화원·다사매곡·현풍):
-                    # 날짜 입력 -> '예약현황' 팝업 열기 -> 1차 시설 드롭다운 & 2차 코트 드롭다운 선택 -> '검색' -> 9개 회차 표 추출!
+                    # 대구 달성군시설관리공단 (화원·다사매곡·현풍): 1달치 고속 팝업 수집
                     fac_label = self.config.get("facility_label", "")
                     court_label = self.config.get("court_label", "")
                     page.goto(site_url, wait_until="networkidle", timeout=28000)
-                    page.wait_for_timeout(1200)
+                    page.wait_for_timeout(1000)
 
-                    for offset in (0, 1, 2):
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
                         # 메인 화면 날짜 입력란에 YYYY-MM-DD 설정
@@ -443,14 +449,14 @@ class AiVisionAdapter(BaseAdapter):
                     page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
                     page.wait_for_timeout(1800)
 
-                    for offset in (0, 1, 2):
+                    for offset in month_offsets:
                         target_date = now + timedelta(days=offset)
                         ds = target_date.strftime("%Y-%m-%d")
                         clicked = smart_click_day(page, target_date.day)
                         if offset > 0 and not clicked:
                             continue
 
-                        if api_key and requests is not None:
+                        if offset < 3 and api_key and requests is not None:
                             shot_bytes = page.screenshot(type="jpeg", quality=72, full_page=True)
                             shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
                             body_text = page.inner_text("body")
