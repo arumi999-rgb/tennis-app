@@ -17,9 +17,61 @@ except ImportError:
     sync_playwright = None
 
 KST = timezone(timedelta(hours=9))
-GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+MODELS_LIST_URL = "https://generativelanguage.googleapis.com/v1beta/models"
+PREFERRED_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-4-hydrogen",
+    "gemini-3-flash-preview",
+]
+
+_CACHED_MODEL = None
+
+def resolve_active_model(api_key):
+    """구글 API에서 현재 사용 가능한 최신 Flash/빠른 모델을 자동으로 찾아 404 방지"""
+    global _CACHED_MODEL
+    if _CACHED_MODEL:
+        return _CACHED_MODEL
+
+    try:
+        resp = requests.get(
+            MODELS_LIST_URL,
+            headers={"x-goog-api-key": api_key},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        models = resp.json().get("models", [])
+        usable = []
+        for m in models:
+            methods = m.get("supportedGenerationMethods", [])
+            name = (m.get("name") or "").replace("models/", "")
+            if "generateContent" in methods and name:
+                usable.append(name)
+
+        for pref in PREFERRED_MODELS:
+            if pref in usable:
+                _CACHED_MODEL = pref
+                return _CACHED_MODEL
+
+        for name in usable:
+            low = name.lower()
+            if ("flash" in low or "hydrogen" in low) and "embedding" not in low and "tts" not in low and "audio" not in low:
+                _CACHED_MODEL = name
+                return _CACHED_MODEL
+
+        if usable:
+            _CACHED_MODEL = usable[0]
+            return _CACHED_MODEL
+    except Exception:
+        pass
+
+    _CACHED_MODEL = "gemini-3.5-flash-lite"
+    return _CACHED_MODEL
 
 def ask_gemini_vision(api_key, site_name, today_str, screenshot_b64, page_text):
+    model_id = resolve_active_model(api_key)
+    endpoint = f"{MODELS_LIST_URL}/{model_id}:generateContent"
+
     prompt = f"""너는 한국 테니스장 예약 화면을 눈으로 보고 정리하는 AI 비서야.
 사이트 이름: {site_name}
 오늘 날짜(한국시간): {today_str}
@@ -60,10 +112,13 @@ def ask_gemini_vision(api_key, site_name, today_str, screenshot_b64, page_text):
         },
     }
     resp = requests.post(
-        f"{GEMINI_ENDPOINT}?key={api_key}",
-        headers={"Content-Type": "application/json"},
+        endpoint,
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+        },
         json=payload,
-        timeout=35,
+        timeout=40,
     )
     resp.raise_for_status()
     data = resp.json()
@@ -93,7 +148,7 @@ class AiVisionAdapter(BaseAdapter):
                         {"time": "19:00~20:00", "period": "야간", "open": False},
                     ]
                 },
-                note="AI 눈(Gemini Vision) 테스트 모드 정상 동작",
+                note="AI 눈(자동 모델 탐지) 테스트 정상",
             )
 
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -115,7 +170,6 @@ class AiVisionAdapter(BaseAdapter):
                 page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
                 page.wait_for_timeout(1800)
 
-                # 예약하기 버튼이 있으면 한 번 눌러서 예약/달력 화면으로 진입 시도
                 has_time = page.evaluate("""() => /\\d{1,2}:\\d{2}\\s*[~\\-]\\s*\\d{1,2}:\\d{2}/.test(document.body.innerText || '')""")
                 if not has_time:
                     for btn_label in ["예약하기", "대관신청", "예약현황", "일정확인"]:
@@ -128,7 +182,6 @@ class AiVisionAdapter(BaseAdapter):
                             except Exception:
                                 pass
 
-                # 오늘·내일 2일치 화면을 AI 눈으로 분석
                 slots_by_date = {}
                 final_note = ""
                 final_status = "ok"
