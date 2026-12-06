@@ -193,6 +193,8 @@ class AiVisionAdapter(BaseAdapter):
         site_url = self.config.get("url", "")
         is_changwon_sisul = "sisulreserve.cwsisul.or.kr" in site_url
         is_changwon_booking = "changwon.go.kr/booking" in site_url
+        is_jinju_siseol = "jjsiseol.or.kr" in site_url
+        is_wjpsc = "wjpsc.or.kr" in site_url
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
         if sync_playwright is None:
@@ -284,8 +286,58 @@ class AiVisionAdapter(BaseAdapter):
                             slots_by_date[ds] = dom_slots
                             open_cnt = sum(1 for s in dom_slots if s["open"])
                             final_note = f"창원 통합예약 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                elif is_jinju_siseol:
+                    # 진주시 시설관리공단 (jjsiseol.or.kr): 달력 td 안의 '예약가능(N)' 클릭 -> 표에서 leaf tr 직접 추출!
+                    page.goto(site_url, wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1600)
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        day_str = str(target_date.day)
+                        clicked_ok = page.evaluate("""(dayStr) => {
+                            const tds = Array.from(document.querySelectorAll('table td'));
+                            for (const td of tds) {
+                                const txt = (td.innerText || '').trim();
+                                const first = txt.split(/\s+/)[0];
+                                if (first !== dayStr) continue;
+                                const btn = Array.from(td.querySelectorAll('a, button')).find(el => (el.innerText || '').includes('예약가능'));
+                                if (btn) { btn.click(); return true; }
+                            }
+                            return false;
+                        }""", day_str)
+                        if offset > 0 and not clicked_ok:
+                            continue
+                        page.wait_for_timeout(1400)
+                        dom_slots = extract_changwon_table_slots(page)
+                        if dom_slots:
+                            slots_by_date[ds] = dom_slots
+                            open_cnt = sum(1 for s in dom_slots if s["open"])
+                            final_note = f"진주시설공단 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                elif is_wjpsc:
+                    # 서진주공공스포츠클럽 (남가람 7코트 + 신안동 3코트): DOM 표 먼저 빠르게 추출하고 비어있을 때만 AI 눈 사용
+                    page.goto(site_url, wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1600)
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        clicked = smart_click_day(page, target_date.day)
+                        if offset > 0 and not clicked:
+                            continue
+                        dom_slots = extract_changwon_table_slots(page)
+                        if dom_slots:
+                            slots_by_date[ds] = dom_slots
+                            open_cnt = sum(1 for s in dom_slots if s["open"])
+                            final_note = f"서진주스포츠클럽 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                        elif api_key and requests is not None:
+                            shot_bytes = page.screenshot(type="jpeg", quality=70, full_page=True)
+                            shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
+                            body_text = page.inner_text("body")
+                            ai_res = ask_gemini_vision(api_key, self.config["name"], ds, shot_b64, body_text, api_snippets)
+                            if ai_res.get("status") == "ok" and ai_res.get("slots"):
+                                slots_by_date[ds] = ai_res["slots"][:24]
+                                final_note = f"🤖 AI 확인 ({ds}): {ai_res.get('note') or '시간표 추출 완료'}"
                 else:
-                    # 진주·함안: 기존 AI 눈 + 3일치 수집
+                    # 함안 등 기타 사이트: 기존 AI 눈 + 3일치 수집
                     page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
                     page.wait_for_timeout(1800)
 
