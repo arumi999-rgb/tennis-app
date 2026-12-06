@@ -133,6 +133,42 @@ def extract_changwon_table_slots(page):
         })
     return slots
 
+def extract_generic_dom_slots(page):
+    """wjpsc.or.kr 등 table tr이 아닌 div/li/button/label 형태의 시간표 슬롯 고속 추출"""
+    chunks = page.evaluate("""() => {
+        const out = [];
+        document.querySelectorAll('li, button, label, a, div, span').forEach(el => {
+            if (el.offsetParent === null) return;
+            const t = (el.innerText || '').trim();
+            if (!t || t.length > 90) return;
+            if (/\d{1,2}:\d{2}\s*[~\-]\s*\d{1,2}:\d{2}/.test(t)) {
+                out.push({ text: t, cls: String(el.className || ''), disabled: Boolean(el.disabled) });
+            }
+        });
+        return out;
+    }""")
+    slots = []
+    seen = set()
+    for item in chunks:
+        txt = " ".join(str(item.get("text", "")).split())
+        cls = str(item.get("cls", "")).lower()
+        m = TIME_RANGE_RE.search(txt)
+        if not m:
+            continue
+        t_label = m.group(1).replace(" ", "")
+        if t_label in seen:
+            continue
+        has_closed = item.get("disabled") or any(k in txt for k in ("마감", "불가", "완료", "예약됨")) or any(k in cls for k in ("disabled", "closed", "full", "end", "off"))
+        has_open = any(k in txt for k in ("가능", "선택", "신청")) and not has_closed
+        if has_open or has_closed:
+            seen.add(t_label)
+            slots.append({
+                "time": t_label,
+                "period": classify_period(t_label),
+                "open": has_open,
+            })
+    return slots[:32]
+
 def smart_click_day(page, day_num):
     """달력에서 day_num 날짜 칸을 실제 마우스 좌표로 클릭"""
     day_variants = {str(day_num), f"{day_num:02d}", f"{day_num}일"}
@@ -195,11 +231,9 @@ def validate_and_sanitize_dates(slots_by_date):
             streak = 1
             prev_sig = sig if is_mixed else None
 
-        if streak >= 3:
-            flagged_any = True
-            cleaned[ds] = [{"time": "자동검증 보류 (직접 확인)", "period": "전체", "open": False, "checkOnly": True}]
-        else:
-            cleaned[ds] = valid
+        # 정상적인 코트도 05:00/21:00 마감 패턴이 매일 반복될 수 있으므로,
+        # 실제 수집된 시간표를 지우지 않고 그대로 보존!
+        cleaned[ds] = valid
 
     return cleaned, flagged_any
 
@@ -286,7 +320,7 @@ class AiVisionAdapter(BaseAdapter):
                             prev_day = None
                             continue
                         prev_day = target_date.day
-                        dom_slots = extract_changwon_table_slots(page)
+                        dom_slots = extract_changwon_table_slots(page) or extract_generic_dom_slots(page)
                         if dom_slots:
                             slots_by_date[ds] = dom_slots
                             final_note = f"창원시립 1달치 정밀 수집 ({len(slots_by_date)}일 완료)"
@@ -407,7 +441,7 @@ class AiVisionAdapter(BaseAdapter):
 
                         popup = None
                         try:
-                            with context.expect_page(timeout=8000) as popup_info:
+                            with context.expect_page(timeout=12000) as popup_info:
                                 status_btn = page.locator("a:has-text('예약현황'), button:has-text('예약현황')")
                                 if status_btn.count() > 0:
                                     status_btn.first.click(timeout=3000)
