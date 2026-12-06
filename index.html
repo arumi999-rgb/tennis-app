@@ -146,45 +146,77 @@
         <div id="alert-list" class="space-y-2"></div>
       </section>
 
-      <!-- TAB 3: ADD CUSTOM SITE -->
+      <!-- TAB 3: ADD CUSTOM SITE + GITHUB AUTO-SYNC -->
       <section id="view-add" class="hidden space-y-3">
+        <!-- GitHub Auto-Sync Connection Card -->
+        <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-emerald-200 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-sm font-extrabold text-slate-900">깃허브 로봇 자동 연동</h2>
+              <p class="text-[11px] text-slate-500 mt-0.5">열쇠(토큰)를 한 번만 넣으면 폰에서 추가한 코트도 로봇이 자동 수집해!</p>
+            </div>
+            <span id="gh-sync-badge" class="px-2 py-0.5 rounded-lg text-[10px] font-extrabold bg-slate-100 text-slate-600">미연결</span>
+          </div>
+          <div class="space-y-1.5">
+            <input id="gh-repo-input" type="text" value="arumi999-rgb/tennis-app" placeholder="아이디/저장소이름" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2" />
+            <div class="flex gap-1.5">
+              <input id="gh-token-input" type="password" placeholder="깃허브 토큰 (github_pat_... 또는 ghp_...)" class="flex-1 min-w-0 text-xs bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-2" />
+              <button id="btn-save-gh" type="button" class="shrink-0 bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-bold px-3 py-2 rounded-xl">저장</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button id="btn-trigger-robot" type="button" class="bg-lime-300 hover:bg-lime-200 text-emerald-950 text-[11px] font-extrabold py-2 rounded-xl transition">
+              🤖 지금 로봇 바로 실행
+            </button>
+            <button id="btn-clear-gh" type="button" class="bg-slate-100 hover:bg-slate-200 text-slate-600 text-[11px] font-bold py-2 rounded-xl transition">
+              열쇠 지우기
+            </button>
+          </div>
+        </div>
+
+        <!-- Add Any Region / Court Form -->
         <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200/80 space-y-3">
           <div>
-            <h2 class="text-sm font-extrabold text-slate-900">내 테니스장 · 동호회 추가</h2>
-            <p class="text-[11px] text-slate-500 mt-0.5">네이버 예약 사설 코트나 동호회(밴드·카페) 링크를 직접 추가해.</p>
+            <h2 class="text-sm font-extrabold text-slate-900">새 테니스장 · 코트 추가</h2>
+            <p class="text-[11px] text-slate-500 mt-0.5">대구·구미 등 원하는 지역을 직접 입력하고 코트 주소를 넣으면 로봇에 바로 등록돼!</p>
           </div>
           <form id="add-venue-form" class="space-y-2.5">
             <div>
-              <label for="new-name" class="block text-[11px] font-bold text-slate-700 mb-1">이름</label>
-              <input id="new-name" type="text" required placeholder="예: 창원 ○○실내테니스장" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
+              <label for="new-name" class="block text-[11px] font-bold text-slate-700 mb-1">코트 이름</label>
+              <input id="new-name" type="text" required placeholder="예: 화원 실내테니스장 1코트" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
             </div>
             <div class="grid grid-cols-2 gap-2">
               <div>
-                <label for="new-region" class="block text-[11px] font-bold text-slate-700 mb-1">지역</label>
-                <select id="new-region" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
-                  <option value="창원">창원</option>
-                  <option value="진주">진주</option>
-                  <option value="함안">함안</option>
-                </select>
+                <label for="new-region" class="block text-[11px] font-bold text-slate-700 mb-1">지역 (직접 입력 가능)</label>
+                <input id="new-region" list="region-suggestions" required placeholder="예: 대구, 구미, 창원" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
+                <datalist id="region-suggestions">
+                  <option value="창원"></option>
+                  <option value="진주"></option>
+                  <option value="함안"></option>
+                  <option value="대구"></option>
+                  <option value="구미"></option>
+                </datalist>
               </div>
               <div>
                 <label for="new-category" class="block text-[11px] font-bold text-slate-700 mb-1">유형</label>
                 <select id="new-category" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2">
+                  <option value="공공">공공 코트</option>
                   <option value="실내·사설">실내·사설</option>
                   <option value="동호회·클럽">동호회·클럽</option>
-                  <option value="공공">공공 코트</option>
                 </select>
               </div>
             </div>
             <div>
-              <label for="new-url" class="block text-[11px] font-bold text-slate-700 mb-1">예약 · 모집 사이트 주소</label>
+              <label for="new-url" class="block text-[11px] font-bold text-slate-700 mb-1">예약 사이트 주소 (URL)</label>
               <input id="new-url" type="url" required placeholder="https://..." class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
             </div>
             <div>
-              <label for="new-memo" class="block text-[11px] font-bold text-slate-700 mb-1">메모</label>
-              <input id="new-memo" type="text" placeholder="예: 네이버 예약, 수요일 게스트 모집" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
+              <label for="new-memo" class="block text-[11px] font-bold text-slate-700 mb-1">메모 (선택)</label>
+              <input id="new-memo" type="text" placeholder="예: 매월 1일 10시 오픈" class="w-full text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2" />
             </div>
-            <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs py-2.5 rounded-xl">+ 내 목록에 저장하기</button>
+            <button id="btn-submit-venue" type="submit" class="w-full bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xs py-2.5 rounded-xl transition">
+              + 추가하고 깃허브 로봇에 자동 등록
+            </button>
           </form>
         </div>
 
@@ -387,7 +419,9 @@
           collectorUrl: state.collectorUrl,
           soundOn: state.soundOn,
           vibrateOn: state.vibrateOn,
-          alertHistory: state.alertHistory.slice(0, 20)
+          alertHistory: state.alertHistory.slice(0, 20),
+          ghRepo: state.ghRepo,
+          ghToken: state.ghToken
         }));
       } catch (e) {}
     }
@@ -414,6 +448,8 @@
       soundOn: saved && typeof saved.soundOn === 'boolean' ? saved.soundOn : true,
       vibrateOn: saved && typeof saved.vibrateOn === 'boolean' ? saved.vibrateOn : true,
       alertHistory: saved && Array.isArray(saved.alertHistory) ? saved.alertHistory : [],
+      ghRepo: saved && typeof saved.ghRepo === 'string' && saved.ghRepo ? saved.ghRepo : 'arumi999-rgb/tennis-app',
+      ghToken: saved && typeof saved.ghToken === 'string' ? saved.ghToken : '',
       autoRunning: false,
       timerId: null,
       remainingSec: 0
@@ -1026,6 +1062,97 @@
         </div>`).join('');
     }
 
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function base64ToUtf8(b64) {
+      const bin = atob(b64.replace(/\n/g, ''));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    async function syncSiteToGithubConfig(newSite, mode = 'add') {
+      if (!state.ghToken || !state.ghRepo || !state.ghRepo.includes('/')) {
+        return { ok: false, reason: 'no_token' };
+      }
+      const apiUrl = `https://api.github.com/repos/${state.ghRepo.trim()}/contents/collector/config.json`;
+      const headers = {
+        'Authorization': `Bearer ${state.ghToken.trim()}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+      try {
+        const getRes = await fetch(apiUrl, { headers, cache: 'no-store' });
+        if (!getRes.ok) throw new Error('목록 읽기 실패 (' + getRes.status + ')');
+        const fileData = await getRes.json();
+        const cfg = JSON.parse(base64ToUtf8(fileData.content));
+        if (!Array.isArray(cfg.sites)) cfg.sites = [];
+
+        if (mode === 'add') {
+          cfg.sites = cfg.sites.filter(s => s.id !== newSite.id);
+          cfg.sites.push({
+            id: newSite.id,
+            name: newSite.name,
+            region: newSite.region,
+            category: newSite.category,
+            adapter: 'ai_vision',
+            url: newSite.url,
+            enabled: true
+          });
+          if (Array.isArray(cfg.target_regions) && !cfg.target_regions.includes(newSite.region)) {
+            cfg.target_regions.push(newSite.region);
+          }
+        } else if (mode === 'delete') {
+          cfg.sites = cfg.sites.filter(s => s.id !== newSite.id);
+        }
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers,
+          body: JSON.stringify({
+            message: mode === 'add' ? `Add court from mobile: ${newSite.name}` : `Remove court from mobile: ${newSite.id}`,
+            content: utf8ToBase64(JSON.stringify(cfg, null, 2)),
+            sha: fileData.sha
+          })
+        });
+        if (!putRes.ok) throw new Error('저장 실패 (' + putRes.status + ')');
+        return { ok: true };
+      } catch (err) {
+        return { ok: false, reason: err.message || '연동 오류' };
+      }
+    }
+
+    async function triggerGithubRobot() {
+      if (!state.ghToken || !state.ghRepo || !state.ghRepo.includes('/')) {
+        showToast('열쇠 필요', '먼저 위 칸에 깃허브 토큰을 저장해 줘!');
+        return;
+      }
+      const url = `https://api.github.com/repos/${state.ghRepo.trim()}/actions/workflows/main.yml/dispatches`;
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          headers: {
+            'Authorization': `Bearer ${state.ghToken.trim()}`,
+            'Accept': 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ ref: 'main' })
+        });
+        if (res.status === 204 || res.ok) {
+          showToast('🤖 로봇 출동!', '지금 깃허브 로봇이 새 코트까지 확인하러 갔어! 2~3분 뒤 새로고침해 봐.');
+        } else {
+          showToast('실행 실패', `권한 확인 필요 (HTTP ${res.status}) — Actions 권한이 켜져 있는지 확인해 줘.`);
+        }
+      } catch (err) {
+        showToast('실행 오류', '네트워크 또는 토큰을 다시 확인해 줘.');
+      }
+    }
+
     function updateCollectorUI() {
       const setupBanner = document.getElementById('setup-info-banner');
       if (setupBanner) setupBanner.classList.toggle('hidden', Boolean(state.collectorUrl));
@@ -1035,6 +1162,20 @@
       document.getElementById('opt-sound').checked = state.soundOn;
       document.getElementById('opt-vibrate').checked = state.vibrateOn;
       if (urlInput && document.activeElement !== urlInput) urlInput.value = state.collectorUrl;
+      const ghBadge = document.getElementById('gh-sync-badge');
+      const ghRepoEl = document.getElementById('gh-repo-input');
+      const ghTokenEl = document.getElementById('gh-token-input');
+      if (ghRepoEl && document.activeElement !== ghRepoEl) ghRepoEl.value = state.ghRepo;
+      if (ghTokenEl && document.activeElement !== ghTokenEl) ghTokenEl.value = state.ghToken;
+      if (ghBadge) {
+        if (state.ghToken) {
+          ghBadge.textContent = '깃허브 연동됨';
+          ghBadge.className = 'px-2 py-0.5 rounded-lg text-[10px] font-extrabold bg-emerald-100 text-emerald-800';
+        } else {
+          ghBadge.textContent = '미연결';
+          ghBadge.className = 'px-2 py-0.5 rounded-lg text-[10px] font-extrabold bg-slate-100 text-slate-600';
+        }
+      }
       if (state.collectorUrl) {
         modeBadge.textContent = '실시간';
         modeBadge.className = 'text-[9px] font-extrabold bg-lime-400 text-emerald-950 px-1.5 py-0.5 rounded shrink-0';
@@ -1209,33 +1350,76 @@
     });
     document.getElementById('btn-clear-history').addEventListener('click', () => { state.alertHistory = []; saveState(); renderAlertHistory(); });
 
-    document.getElementById('add-venue-form').addEventListener('submit', e => {
+    document.getElementById('btn-save-gh').addEventListener('click', () => {
+      const repo = document.getElementById('gh-repo-input').value.trim();
+      const token = document.getElementById('gh-token-input').value.trim();
+      if (!repo.includes('/') || !token) {
+        showToast('입력 확인', '저장소 이름(아이디/이름)과 깃허브 토큰을 모두 넣어줘!');
+        return;
+      }
+      state.ghRepo = repo;
+      state.ghToken = token;
+      saveState();
+      updateCollectorUI();
+      showToast('깃허브 연동 저장!', '이제 폰에서 코트를 추가하면 깃허브 로봇에도 자동 등록돼!');
+    });
+
+    document.getElementById('btn-clear-gh').addEventListener('click', () => {
+      state.ghToken = '';
+      document.getElementById('gh-token-input').value = '';
+      saveState();
+      updateCollectorUI();
+      showToast('열쇠 삭제됨', '폰에 저장된 깃허브 토큰을 지웠어.');
+    });
+
+    document.getElementById('btn-trigger-robot').addEventListener('click', () => {
+      triggerGithubRobot();
+    });
+
+    document.getElementById('add-venue-form').addEventListener('submit', async e => {
       e.preventDefault();
       const name = document.getElementById('new-name').value.trim();
-      const region = document.getElementById('new-region').value;
+      const region = document.getElementById('new-region').value.trim();
       const category = document.getElementById('new-category').value;
       const url = document.getElementById('new-url').value.trim();
       const memo = document.getElementById('new-memo').value.trim();
-      if (!name || !url) return;
+      if (!name || !region || !url) return;
+
+      const submitBtn = document.getElementById('btn-submit-venue');
+      submitBtn.disabled = true;
+      submitBtn.textContent = '깃허브 로봇에 등록 중...';
+
       const newItem = {
         id: 'custom-' + Date.now(),
         name, region, category,
         operator: '직접 추가',
-        rule: memo || '직접 등록한 링크',
+        rule: memo || '직접 등록한 코트 (로봇 수집 대기 중)',
         url,
         isCustom: true,
-        slots: [{ time: '직접 확인', period: '전체', open: false, checkOnly: true }],
+        slots: [{ time: '수집 대기 중', period: '전체', open: false, checkOnly: true }],
         slotsByDate: {}
       };
       state.venues.unshift(newItem);
       state.watchedIds.add(newItem.id);
       saveState();
+
+      const syncRes = await syncSiteToGithubConfig(newItem, 'add');
+      submitBtn.disabled = false;
+      submitBtn.textContent = '+ 추가하고 깃허브 로봇에 자동 등록';
+
       e.target.reset();
       state.selectedRegion = region;
       state.selectedCourtId = newItem.id;
       switchTab('home');
       renderAll();
-      showToast('저장 완료!', `${name}을(를) 추가했어.`);
+
+      if (syncRes.ok) {
+        showToast('로봇 자동 등록 완료! 🎉', `${name}이(가) 깃허브 로봇에 등록됐어! '지금 로봇 바로 실행'을 누르면 바로 수집해 와.`);
+      } else if (syncRes.reason === 'no_token') {
+        showToast('폰에 저장 완료', `${name}을(를) 추가했어! 로봇 자동 수집까지 원하면 '사이트 추가' 탭 위쪽에 깃허브 토큰을 넣어줘.`);
+      } else {
+        showToast('폰 저장 완료 (로봇 등록 실패)', `깃허브 연동 오류: ${syncRes.reason}`);
+      }
     });
 
     document.getElementById('add-schedule-form').addEventListener('submit', e => {
