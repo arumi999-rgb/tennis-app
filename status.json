@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 09:30:11",
+  "updated_at": "2026-12-06 09:39:12",
   "mode": "live",
   "count": 6,
   "venues": [
@@ -9,28 +9,47 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-06 09:29:14",
+      "checked_at": "2026-12-06 09:38:10",
+      "status": "check_needed",
+      "slots": [
+        {
+          "time": "직접 확인 필요",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
+        }
+      ],
+      "slots_by_date": {},
+      "note": "🤖 AI 분석 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  - navigatin)"
+    },
+    {
+      "id": "jj-namgaram",
+      "name": "남가람체육공원 테니스장",
+      "region": "진주",
+      "category": "실내·사설",
+      "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
+      "checked_at": "2026-12-06 09:38:23",
       "status": "ok",
       "slots": [
         {
           "time": "06:00~07:00",
           "period": "오전",
-          "open": true
+          "open": false
         },
         {
           "time": "07:00~08:00",
           "period": "오전",
-          "open": true
+          "open": false
         },
         {
           "time": "08:00~09:00",
           "period": "오전",
-          "open": true
+          "open": false
         },
         {
           "time": "09:00~10:00",
           "period": "오전",
-          "open": true
+          "open": false
         },
         {
           "time": "10:00~11:00",
@@ -65,12 +84,12 @@
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": true
+          "open": false
         },
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": true
+          "open": false
         },
         {
           "time": "18:00~19:00",
@@ -88,7 +107,7 @@
           "open": true
         },
         {
-          "time": "21:00~22:00",
+          "time": "21:00~21:30",
           "period": "야간",
           "open": true
         }
@@ -98,22 +117,22 @@
           {
             "time": "06:00~07:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "07:00~08:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "08:00~09:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "09:00~10:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "10:00~11:00",
@@ -148,12 +167,12 @@
           {
             "time": "16:00~17:00",
             "period": "오후",
-            "open": true
+            "open": false
           },
           {
             "time": "17:00~18:00",
             "period": "오후",
-            "open": true
+            "open": false
           },
           {
             "time": "18:00~19:00",
@@ -171,265 +190,7 @@
             "open": true
           },
           {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-07": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ]
-      },
-      "note": "🤖 AI 확인: 오늘 16개 시간대 모두 예약 가능합니다."
-    },
-    {
-      "id": "jj-namgaram",
-      "name": "남가람체육공원 테니스장",
-      "region": "진주",
-      "category": "실내·사설",
-      "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-06 09:29:28",
-      "status": "ok",
-      "slots": [
-        {
-          "time": "06:00 ~ 07:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "07:00 ~ 08:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "08:00 ~ 09:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "09:00 ~ 10:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "10:00 ~ 11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00 ~ 12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00 ~ 13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00 ~ 14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00 ~ 15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00 ~ 16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00 ~ 17:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "17:00 ~ 18:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "18:00 ~ 19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00 ~ 20:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "20:00 ~ 21:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "21:00 ~ 21:30",
-          "period": "야간",
-          "open": true
-        }
-      ],
-      "slots_by_date": {
-        "2026-12-06": [
-          {
-            "time": "06:00 ~ 07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00 ~ 08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00 ~ 09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00 ~ 10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00 ~ 11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00 ~ 12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00 ~ 13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00 ~ 14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00 ~ 15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00 ~ 16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00 ~ 17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00 ~ 18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00 ~ 19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00 ~ 20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00 ~ 21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00 ~ 21:30",
+            "time": "21:00~21:30",
             "period": "야간",
             "open": true
           }
@@ -443,7 +204,7 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
-      "checked_at": "2026-12-06 09:29:41",
+      "checked_at": "2026-12-06 09:38:41",
       "status": "check_needed",
       "slots": [
         {
@@ -454,7 +215,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 날짜별 달력 화면만 보이고 구체적인 시간표가 아직 선택되지 않았습니다."
+      "note": "🤖 AI 확인: 날짜별 잔여 코트 수(달력)만 보이고 세부 시간표는 아직 선택되지 않았습니다."
     },
     {
       "id": "cw-315",
@@ -462,7 +223,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-06 09:29:52",
+      "checked_at": "2026-12-06 09:38:52",
       "status": "check_needed",
       "slots": [
         {
@@ -473,7 +234,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 날짜별 구체적인 시간표(예약 슬롯)가 화면에 보이지 않아 추가 확인이 필요합니다."
+      "note": "🤖 AI 확인: 달력 및 시간표 화면이 보이지 않아 추가적인 예약 버튼 클릭이나 확인이 필요합니다."
     },
     {
       "id": "cw-denso",
@@ -481,7 +242,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://courtskorea.com/courts/gyeongnam-changwonsi-densomunhwagongwon-teniseujang",
-      "checked_at": "2026-12-06 09:30:00",
+      "checked_at": "2026-12-06 09:39:01",
       "status": "check_needed",
       "slots": [
         {
@@ -492,7 +253,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 AI 확인: 달력이나 예약 시간표가 화면에 보이지 않아 확인이 필요합니다."
+      "note": "🤖 AI 확인: 달력 및 예약 시간표가 화면에 보이지 않아 확인이 필요합니다."
     },
     {
       "id": "ha-sportsclub",
@@ -500,7 +261,7 @@
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-06 09:30:11",
+      "checked_at": "2026-12-06 09:39:12",
       "status": "check_needed",
       "slots": [
         {
