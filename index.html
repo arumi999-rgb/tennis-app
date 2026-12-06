@@ -546,6 +546,8 @@
         if (existing) {
           const prevOpen = existing.slots.some(s => s.open);
           const nextOpen = newSlots.some(s => s.open);
+          if (incoming.name) existing.name = incoming.name;
+          if (incoming.url) existing.url = incoming.url;
           existing.slots = newSlots;
           existing.slotsByDate = incoming.slots_by_date || {};
           existing.collectorStatus = incoming.status || 'ok';
@@ -558,14 +560,16 @@
           state.venues.push({
             id: incoming.id || ('col-' + Date.now()),
             name: incoming.name || '수집된 테니스장',
-            region: incoming.region || '진주',
+            region: incoming.region || '창원',
             category: incoming.category || '공공',
             operator: sourceLabel,
             address: '',
             rule: incoming.note || '수집기에서 가져온 테니스장',
             url: incoming.url || '#',
-            isCustom: true,
-            slots: newSlots
+            isCustom: false,
+            slots: newSlots,
+            slotsByDate: incoming.slots_by_date || {},
+            collectorStatus: incoming.status || 'ok'
           });
         }
       });
