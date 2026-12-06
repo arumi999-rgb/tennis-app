@@ -437,6 +437,7 @@
       // selectedCourtId !== null -> Level 3: Full Multi-Date & Hourly Detail for that Court
       selectedRegion: null,
       selectedCourtId: null,
+      selectedDateFilter: '전체',
       categoryFilter: '전체',
       onlyOpenFilter: false,
       venues: [
@@ -523,8 +524,36 @@
       return [{ date: D0, slots: normalizeSlotsWithCurrentTime(D0, v.slots) }];
     }
 
+    function getAvailableDatesList() {
+      const set = new Set([D0, D1, D2]);
+      state.venues.forEach(v => {
+        if (v.slotsByDate) Object.keys(v.slotsByDate).forEach(k => set.add(k));
+      });
+      return Array.from(set).sort().slice(0, 5);
+    }
+
+    function renderDateFilterBar() {
+      const dates = getAvailableDatesList();
+      const pills = [
+        `<button type="button" data-action="set-date-filter" data-date="전체" class="px-2.5 py-1 rounded-lg text-[11px] shrink-0 transition ${
+          state.selectedDateFilter === '전체' ? 'font-extrabold bg-emerald-700 text-white shadow-sm' : 'font-bold bg-slate-100 text-slate-600'
+        }">전체 날짜</button>`
+      ];
+      dates.forEach(ds => {
+        const label = formatDateWithKoreanDay(ds).replace(' · ', ' ');
+        const active = state.selectedDateFilter === ds;
+        pills.push(`<button type="button" data-action="set-date-filter" data-date="${ds}" class="px-2.5 py-1 rounded-lg text-[11px] shrink-0 transition ${
+          active ? 'font-extrabold bg-emerald-700 text-white shadow-sm' : 'font-bold bg-slate-100 text-slate-600'
+        }">${escapeHtml(label)}</button>`);
+      });
+      return `<div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5">${pills.join('')}</div>`;
+    }
+
     function getVenueTotalOpenSummary(v) {
-      const entries = getAllDateEntriesForVenue(v);
+      let entries = getAllDateEntriesForVenue(v);
+      if (state.selectedDateFilter !== '전체') {
+        entries = entries.filter(e => e.date === state.selectedDateFilter);
+      }
       let openCount = 0;
       let totalSlots = 0;
       let hasCheckOnly = v.collectorStatus === 'check_needed';
@@ -799,11 +828,12 @@
 
       return `
         <div class="space-y-3">
-          <div class="flex items-center justify-between px-0.5">
-            <div>
-              <h2 class="text-sm font-extrabold text-slate-900">지역을 선택해 주세요</h2>
-              <p class="text-[11px] text-slate-500">전체 ${totalCourts}개 코트 · 예약 가능 시간 총 ${totalOpenAll}건</p>
+          <div class="bg-white rounded-2xl p-3 shadow-sm border border-slate-200/90 space-y-2">
+            <div class="flex items-center justify-between">
+              <h2 class="text-sm font-extrabold text-slate-900">날짜 · 지역 선택</h2>
+              <span class="text-[11px] font-bold text-emerald-700">${totalCourts}코트 · 가능 ${totalOpenAll}건</span>
             </div>
+            ${renderDateFilterBar()}
           </div>
           <div class="space-y-2.5">${cardsHtml}</div>
         </div>`;
@@ -877,6 +907,8 @@
                 <span class="text-[11px] font-bold text-emerald-700 ml-1">${filtered.length}곳</span>
               </div>
             </div>
+            <!-- Date Filter Bar inside Region View -->
+            ${renderDateFilterBar()}
             <!-- Compact Filter Row -->
             <div class="flex items-center justify-between gap-1.5">
               <div class="flex gap-1">
@@ -1269,6 +1301,9 @@
         }
       } else if (action === 'back-courts') {
         state.selectedCourtId = null;
+        renderAll();
+      } else if (action === 'set-date-filter') {
+        state.selectedDateFilter = target.dataset.date || '전체';
         renderAll();
       } else if (action === 'set-cat') {
         state.categoryFilter = target.dataset.cat;
