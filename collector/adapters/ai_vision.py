@@ -4,7 +4,7 @@ import os
 import re
 from datetime import datetime, timezone, timedelta
 from .base import BaseAdapter
-from .site_precision import SitePrecisionAdapter, click_calendar_day
+from .site_precision import SitePrecisionAdapter, click_calendar_day, classify_period
 
 try:
     import requests
@@ -24,67 +24,54 @@ PREFERRED_MODELS = [
     "gemini-4-hydrogen",
     "gemini-3-flash-preview",
 ]
+TIME_RANGE_RE = re.compile(r"(\d{1,2}:\d{2}\s*[~\-]\s*\d{1,2}:\d{2})")
 
 _CACHED_MODEL = None
 
 def resolve_active_model(api_key):
-    """구글 API에서 현재 사용 가능한 최신 Flash/빠른 모델을 자동으로 찾아 404 방지"""
     global _CACHED_MODEL
     if _CACHED_MODEL:
         return _CACHED_MODEL
-
     try:
-        resp = requests.get(
-            MODELS_LIST_URL,
-            headers={"x-goog-api-key": api_key},
-            timeout=15,
-        )
+        resp = requests.get(MODELS_LIST_URL, headers={"x-goog-api-key": api_key}, timeout=15)
         resp.raise_for_status()
-        models = resp.json().get("models", [])
-        usable = []
-        for m in models:
-            methods = m.get("supportedGenerationMethods", [])
-            name = (m.get("name") or "").replace("models/", "")
-            if "generateContent" in methods and name:
-                usable.append(name)
-
+        usable = [
+            (m.get("name") or "").replace("models/", "")
+            for m in resp.json().get("models", [])
+            if "generateContent" in m.get("supportedGenerationMethods", []) and m.get("name")
+        ]
         for pref in PREFERRED_MODELS:
             if pref in usable:
                 _CACHED_MODEL = pref
                 return _CACHED_MODEL
-
         for name in usable:
             low = name.lower()
             if ("flash" in low or "hydrogen" in low) and "embedding" not in low and "tts" not in low and "audio" not in low:
                 _CACHED_MODEL = name
                 return _CACHED_MODEL
-
         if usable:
             _CACHED_MODEL = usable[0]
             return _CACHED_MODEL
     except Exception:
         pass
-
     _CACHED_MODEL = "gemini-3.5-flash-lite"
     return _CACHED_MODEL
 
 def ask_gemini_vision(api_key, site_name, target_date_str, screenshot_b64, page_text, api_snippets):
     model_id = resolve_active_model(api_key)
     endpoint = f"{MODELS_LIST_URL}/{model_id}:generateContent"
-
     api_context = "\n".join(api_snippets[-6:])[:3500] if api_snippets else "(없음)"
 
-    prompt = f"""너는 한국 테니스장 예약 화면과 백엔드 API 응답을 보고 정확한 예약 현황을 정리하는 AI 비서야.
+    prompt = f"""너는 한국 테니스장 예약 화면과 서버 응답을 보고 정확한 예약 현황을 정리하는 AI 비서야.
 사이트 이름: {site_name}
 확인 대상 날짜(한국시간): {target_date_str}
 
-첨부한 웹페이지 스크린샷, 화면 텍스트, 그리고 사이트가 서버에서 받아온 JSON 데이터를 모두 참고해서 {target_date_str}의 예약 가능/마감 시간표를 정확히 JSON으로 정리해.
+첨부한 스크린샷과 텍스트를 보고 {target_date_str}의 예약 가능/마감 시간표를 정확히 JSON으로 정리해.
 - 절대 없는 시간표를 지어내지 마.
-- 시간대별 목록(예: 08:00~09:00 가능/마감)이 보이면 모든 시간대를 slots에 넣어.
-- 만약 시간대별 목록은 안 보이고 달력에 날짜별 잔여 건수(예: 7일 12건 가능)만 보이면, slots에 {{"time": "{target_date_str[5:]} 잔여 N건", "period": "전체", "open": true}} 형태로 넣고 status를 "ok"로 해.
-- 로그인/본인인증 벽이나 달력 자체가 전혀 안 보일 때만 status를 "check_needed"로 해.
+- 시간대별 표(예: 06:00~07:00 가능/불가)가 보이면 모든 시간대를 slots에 넣어.
+- 로그인/본인인증 벽이나 달력/시간표 자체가 전혀 안 보일 때만 status를 "check_needed"로 해.
 
-반드시 아래 JSON 형식만 출력해 (마크다운 코드블록 없이 순수 JSON):
+반드시 아래 JSON 형식만 출력해:
 {{
   "status": "ok" 또는 "check_needed",
   "note": "초보자도 한눈에 이해할 수 있는 짧은 한국어 요약 1줄",
@@ -100,76 +87,88 @@ def ask_gemini_vision(api_key, site_name, target_date_str, screenshot_b64, page_
 {page_text[:2200]}
 """
     payload = {
-        "contents": [
-            {
-                "parts": [
-                    {"text": prompt},
-                    {
-                        "inline_data": {
-                            "mime_type": "image/jpeg",
-                            "data": screenshot_b64,
-                        }
-                    },
-                ]
-            }
-        ],
-        "generationConfig": {
-            "temperature": 0.1,
-            "responseMimeType": "application/json",
-        },
+        "contents": [{
+            "parts": [
+                {"text": prompt},
+                {"inline_data": {"mime_type": "image/jpeg", "data": screenshot_b64}},
+            ]
+        }],
+        "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
     }
     resp = requests.post(
         endpoint,
-        headers={
-            "Content-Type": "application/json",
-            "x-goog-api-key": api_key,
-        },
+        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
         json=payload,
         timeout=40,
     )
     resp.raise_for_status()
-    data = resp.json()
-    raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+    raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
     raw_text = re.sub(r"^```json\s*|\s*```$", "", raw_text, flags=re.MULTILINE).strip()
     return json.loads(raw_text)
 
-def smart_click_day(page, day_num):
-    """일반 table 달력 + 창원시설공단 React 달력 모두에서 실제 마우스 좌표 클릭으로 날짜 선택"""
-    if click_calendar_day(page, day_num):
-        return True
+def extract_changwon_table_slots(page):
+    """창원시설공단(sisulreserve.cwsisul.or.kr) 시간표 테이블('08:00 ~ 09:00 | 0 / 1팀 | 가능') 직접 추출"""
+    rows = page.evaluate("""() => {
+        return Array.from(document.querySelectorAll('table tr')).map(tr =>
+            Array.from(tr.querySelectorAll('td, th')).map(td => (td.innerText || '').trim())
+        );
+    }""")
+    slots = []
+    seen = set()
+    for cols in rows:
+        row_text = " | ".join(cols)
+        m = TIME_RANGE_RE.search(row_text)
+        if not m:
+            continue
+        t_label = m.group(1).replace(" ", "")
+        if t_label in seen:
+            continue
+        seen.add(t_label)
+        # '0 / 1팀' 또는 '가능'이 있고 '불가'가 없으면 예약 가능
+        is_open = ("가능" in row_text or "0 / 1" in row_text or "0/1" in row_text) and ("불가" not in row_text)
+        slots.append({
+            "time": t_label,
+            "period": classify_period(t_label),
+            "open": is_open,
+        })
+    return slots
 
+def smart_click_day(page, day_num):
+    """달력에서 day_num 날짜 칸을 실제 마우스 좌표로 클릭"""
     day_variants = {str(day_num), f"{day_num:02d}", f"{day_num}일"}
     try:
-        # 화면 내 달력 셀 좌표를 찾아 Playwright 실제 mouse.click() 실행 (React 이벤트 100% 작동)
         coords = page.evaluate("""(variants) => {
             const set = new Set(variants);
             const els = Array.from(document.querySelectorAll(
-                'button, a, td, [role="gridcell"], [class*="day"], [class*="date"], [class*="cal"] div, [class*="calendar"] div'
+                'td, button, a, [role="gridcell"], [class*="day"], [class*="date"], [class*="cal"] div, [class*="calendar"] div'
             ));
+            // 작은(가장 안쪽) 날짜 셀을 우선 찾기 위해 면적 오름차순 정렬
+            const matched = [];
             for (const el of els) {
                 const r = el.getBoundingClientRect();
-                if (r.width < 18 || r.height < 18 || r.width > 240 || r.height > 200) continue;
+                if (r.width < 18 || r.height < 18 || r.width > 220 || r.height > 180) continue;
                 const txt = (el.innerText || '').trim();
                 if (!txt || txt.length > 45) continue;
                 const firstToken = txt.split(/\\s+/)[0];
                 if (!set.has(firstToken) && !set.has(txt)) continue;
                 const cls = String(el.className || '').toLowerCase();
-                if (el.disabled || el.getAttribute('aria-disabled') === 'true' || /disabled|past|impossible|closed/.test(cls)) continue;
-                if (/예약\\s*불가|마감/.test(txt) && !/가능|잔여/.test(txt)) continue;
-                return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+                if (el.disabled || el.getAttribute('aria-disabled') === 'true' || /disabled|past|impossible/.test(cls)) continue;
+                matched.push({ x: r.left + r.width / 2, y: r.top + r.height / 2, area: r.width * r.height });
             }
-            return null;
+            if (!matched.length) return null;
+            matched.sort((a, b) => a.area - b.area);
+            return matched[0];
         }""", list(day_variants))
         if coords:
             page.mouse.click(coords["x"], coords["y"])
-            page.wait_for_timeout(2200)
+            page.wait_for_timeout(2000)
             return True
     except Exception:
         pass
-    return False
+    return click_calendar_day(page, day_num)
 
 class AiVisionAdapter(BaseAdapter):
-    """Playwright(실제 클릭 + API 가로채기) + Gemini AI 눈 결합 정밀 수집기"""
+    """창원시설공단 전용 단독선택 파서 + Gemini AI 눈 결합 수집기"""
 
     def fetch(self, test_mode=False):
         now = datetime.now(KST)
@@ -179,29 +178,28 @@ class AiVisionAdapter(BaseAdapter):
             return self.build_result(
                 status="ok",
                 slots=[
-                    {"time": "06:00~07:00", "period": "오전", "open": True},
-                    {"time": "09:00~10:00", "period": "오전", "open": True},
-                    {"time": "19:00~20:00", "period": "야간", "open": False},
+                    {"time": "08:00~09:00", "period": "오전", "open": True},
+                    {"time": "09:00~10:00", "period": "오전", "open": False},
                 ],
                 slots_by_date={
                     today_str: [
-                        {"time": "06:00~07:00", "period": "오전", "open": True},
-                        {"time": "09:00~10:00", "period": "오전", "open": True},
-                        {"time": "19:00~20:00", "period": "야간", "open": False},
+                        {"time": "08:00~09:00", "period": "오전", "open": True},
+                        {"time": "09:00~10:00", "period": "오전", "open": False},
                     ]
                 },
-                note="AI 눈(API 가로채기+실제 클릭) 테스트 정상",
+                note="창원 단독선택 파서 + AI 눈 테스트 정상",
             )
 
+        is_changwon_sisul = "sisulreserve.cwsisul.or.kr" in self.config.get("url", "")
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-        if not api_key or requests is None or sync_playwright is None:
-            fallback = SitePrecisionAdapter(self.config).fetch(test_mode=False)
-            if not api_key:
-                fallback["note"] = "[AI 열쇠 미등록] " + fallback.get("note", "")
-            return fallback
+
+        if sync_playwright is None:
+            return SitePrecisionAdapter(self.config).fetch(test_mode=False)
 
         try:
             api_snippets = []
+            slots_by_date = {}
+            final_note = ""
 
             with sync_playwright() as p:
                 browser = p.chromium.launch(headless=True)
@@ -212,7 +210,6 @@ class AiVisionAdapter(BaseAdapter):
                 )
                 page = context.new_page()
 
-                # 사이트 백엔드 JSON API 응답을 자동으로 가로채서 AI에게 함께 전달
                 def on_response(resp):
                     try:
                         ct = resp.headers.get("content-type", "")
@@ -226,67 +223,50 @@ class AiVisionAdapter(BaseAdapter):
                         pass
 
                 page.on("response", on_response)
-                page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
-                page.wait_for_timeout(1800)
 
-                has_time = page.evaluate("""() => /\\d{1,2}:\\d{2}\\s*[~\\-]\\s*\\d{1,2}:\\d{2}/.test(document.body.innerText || '')""")
-                if not has_time:
-                    # 창원시립처럼 여러 코트 카드가 있는 경우 '실내테니스장 1번코트' 카드의 예약하기를 실제 마우스 클릭
-                    card_coords = page.evaluate("""() => {
-                        const keywords = ['실내테니스장 1번코트', '실내테니스장', '테니스장', '야외경기장'];
-                        const btns = Array.from(document.querySelectorAll('a, button')).filter(el => (el.innerText || '').includes('예약하기'));
-                        for (const kw of keywords) {
-                            for (const btn of btns) {
-                                const card = btn.closest('li, article, .card, .box, div');
-                                if (card && (card.innerText || '').includes(kw)) {
-                                    const r = btn.getBoundingClientRect();
-                                    return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
-                                }
-                            }
-                        }
-                        return null;
-                    }""")
-                    if card_coords:
-                        page.mouse.click(card_coords["x"], card_coords["y"])
-                        page.wait_for_timeout(2800)
-                    else:
-                        for btn_label in ["예약하기", "대관신청", "예약현황", "일정확인"]:
-                            loc = page.locator(f"a:has-text('{btn_label}'), button:has-text('{btn_label}')")
-                            if loc.count() > 0:
-                                try:
-                                    loc.first.click(timeout=3000)
-                                    page.wait_for_timeout(2200)
-                                    break
-                                except Exception:
-                                    pass
+                if is_changwon_sisul:
+                    # 창원시설공단은 두 날짜가 동시에 선택되면 시간표가 사라지므로
+                    # 날짜마다 페이지를 깨끗하게 새로 열어서 1개 날짜만 단독 선택!
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
+                        page.wait_for_timeout(1600)
 
-                slots_by_date = {}
-                final_note = ""
-                final_status = "ok"
+                        clicked = smart_click_day(page, target_date.day)
+                        if not clicked:
+                            continue
 
-                # 오늘·내일·모레 3일치 전부 시도 (오늘이 당일 마감이어도 내일·모레 계속 수집)
-                for offset in (0, 1, 2):
-                    target_date = now + timedelta(days=offset)
-                    ds = target_date.strftime("%Y-%m-%d")
-                    clicked = smart_click_day(page, target_date.day)
-                    if offset > 0 and not clicked:
-                        continue
+                        dom_slots = extract_changwon_table_slots(page)
+                        if dom_slots:
+                            slots_by_date[ds] = dom_slots
+                            open_cnt = sum(1 for s in dom_slots if s["open"])
+                            final_note = f"창원시립 실내1코트 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(dom_slots)}건)"
+                else:
+                    # 진주·창원 기타·함안: 기존 AI 눈 + 3일치 수집
+                    page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1800)
 
-                    shot_bytes = page.screenshot(type="jpeg", quality=72, full_page=True)
-                    shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
-                    body_text = page.inner_text("body")
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        clicked = smart_click_day(page, target_date.day)
+                        if offset > 0 and not clicked:
+                            continue
 
-                    ai_res = ask_gemini_vision(api_key, self.config["name"], ds, shot_b64, body_text, api_snippets)
-                    ai_status = ai_res.get("status", "check_needed")
-                    ai_slots = ai_res.get("slots") or []
-                    ai_note = ai_res.get("note") or ""
-
-                    if ai_status == "ok" and ai_slots:
-                        slots_by_date[ds] = ai_slots[:24]
-                        final_status = "ok"
-                        final_note = f"🤖 AI 확인 ({ds}): {ai_note}" if ai_note else f"🤖 AI 확인: {ds} 시간표 추출 완료"
-                    elif not final_note:
-                        final_note = f"🤖 AI 확인: {ai_note}" if ai_note else "🤖 AI 화면 분석 완료"
+                        if api_key and requests is not None:
+                            shot_bytes = page.screenshot(type="jpeg", quality=72, full_page=True)
+                            shot_b64 = base64.b64encode(shot_bytes).decode("ascii")
+                            body_text = page.inner_text("body")
+                            ai_res = ask_gemini_vision(api_key, self.config["name"], ds, shot_b64, body_text, api_snippets)
+                            ai_status = ai_res.get("status", "check_needed")
+                            ai_slots = ai_res.get("slots") or []
+                            ai_note = ai_res.get("note") or ""
+                            if ai_status == "ok" and ai_slots:
+                                slots_by_date[ds] = ai_slots[:24]
+                                final_note = f"🤖 AI 확인 ({ds}): {ai_note}" if ai_note else f"🤖 AI 확인: {ds} 시간표 추출 완료"
+                            elif not final_note:
+                                final_note = f"🤖 AI 확인: {ai_note}" if ai_note else "🤖 AI 화면 분석 완료"
 
                 browser.close()
 
@@ -302,11 +282,11 @@ class AiVisionAdapter(BaseAdapter):
             return self.build_result(
                 status="check_needed",
                 slots=[{"time": "직접 확인 필요", "period": "전체", "open": False, "checkOnly": True}],
-                note=final_note or "🤖 AI 확인: 로그인 또는 직접 확인이 필요한 사이트야",
+                note=final_note or "사이트에서 시간표를 찾지 못했어 (아래 버튼으로 직접 확인)",
             )
         except Exception as e:
             return self.build_result(
                 status="check_needed",
                 slots=[{"time": "직접 확인 필요", "period": "전체", "open": False, "checkOnly": True}],
-                note=f"🤖 AI 분석 오류 ({str(e)[:60]})",
+                note=f"수집 오류 ({str(e)[:60]})",
             )

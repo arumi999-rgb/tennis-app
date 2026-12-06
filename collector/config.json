@@ -1,5 +1,5 @@
 {
-  "app_name": "경남 테니스 알리미 (Gemini AI 눈 버전)",
+  "app_name": "경남 테니스 알리미 (창원 구조 완벽 반영)",
   "target_regions": ["진주", "창원", "함안"],
   "default_interval_minutes": 15,
   "sites": [
@@ -23,11 +23,11 @@
     },
     {
       "id": "cw-city",
-      "name": "창원시립테니스장 (실내·실외)",
+      "name": "창원시립테니스장 (실내 1번코트)",
       "region": "창원",
       "category": "실내·사설",
       "adapter": "ai_vision",
-      "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/list/4e733524-1ba1-4eb9-9dfa-27857deaa8a7",
+      "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcf85648-f927-409a-8875-58ef6af1dd35",
       "enabled": true
     },
     {
