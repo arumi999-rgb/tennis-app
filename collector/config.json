@@ -1,6 +1,11 @@
 {
   "app_name": "경남 테니스 알리미 (진주 11 + 창원 12 + 함안 1 = 24코트)",
-  "target_regions": ["창원", "진주", "함안"],
+  "target_regions": [
+    "창원",
+    "진주",
+    "함안",
+    "대구"
+  ],
   "default_interval_minutes": 15,
   "sites": [
     {
@@ -217,6 +222,15 @@
       "category": "동호회·클럽",
       "adapter": "ai_vision",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
+      "enabled": true
+    },
+    {
+      "id": "custom-1796533844308",
+      "name": "화원테니스장",
+      "region": "대구",
+      "category": "실내·사설",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
       "enabled": true
     }
   ]
