@@ -110,7 +110,7 @@ def extract_changwon_table_slots(page):
     """창원시설공단·창원통합예약 시간표 테이블 직접 추출 (중첩 바깥 tr 제외로 09:00 오표시 버그 해결)"""
     rows = page.evaluate("""() => {
         return Array.from(document.querySelectorAll('table tr'))
-            .filter(tr => !tr.querySelector('table'))
+            .filter(tr => !tr.querySelector('table') && tr.offsetParent !== null && tr.getBoundingClientRect().height > 0)
             .map(tr => Array.from(tr.children).map(td => (td.innerText || '').trim()));
     }""")
     slots = []
@@ -166,6 +166,42 @@ def smart_click_day(page, day_num):
     except Exception:
         pass
     return click_calendar_day(page, day_num)
+
+def validate_and_sanitize_dates(slots_by_date):
+    """거짓 정보 자동 감지기: 날짜 전환 실패로 같은 혼합 시간표가 3일 이상 연속 복붙되면 자동 차단"""
+    if not slots_by_date:
+        return slots_by_date, False
+
+    sorted_dates = sorted(slots_by_date.keys())
+    flagged_any = False
+    cleaned = {}
+    prev_sig = None
+    streak = 0
+
+    for ds in sorted_dates:
+        raw = slots_by_date[ds] or []
+        valid = [s for s in raw if s.get("time")]
+        if not valid:
+            continue
+
+        # 전체 가능이거나 전체 마감인 정상 패턴은 중복 허용, 혼합 패턴만 복붙 의심 검사
+        opens = [bool(s.get("open")) for s in valid if not s.get("checkOnly")]
+        is_mixed = (True in opens) and (False in opens) and len(opens) >= 3
+        sig = tuple((s.get("time"), bool(s.get("open"))) for s in valid)
+
+        if is_mixed and sig == prev_sig:
+            streak += 1
+        else:
+            streak = 1
+            prev_sig = sig if is_mixed else None
+
+        if streak >= 3:
+            flagged_any = True
+            cleaned[ds] = [{"time": "자동검증 보류 (직접 확인)", "period": "전체", "open": False, "checkOnly": True}]
+        else:
+            cleaned[ds] = valid
+
+    return cleaned, flagged_any
 
 class AiVisionAdapter(BaseAdapter):
     """창원시설공단 전용 단독선택 파서 + Gemini AI 눈 결합 수집기"""
@@ -473,12 +509,15 @@ class AiVisionAdapter(BaseAdapter):
                 browser.close()
 
             if slots_by_date:
+                slots_by_date, flagged = validate_and_sanitize_dates(slots_by_date)
                 default_slots = slots_by_date.get(today_str) or next(iter(slots_by_date.values()))
+                trust_tag = "⚠️ 일부 날짜 중복 의심(확인 필요)" if flagged else "✅ 자동검증 통과"
+                note_out = f"{trust_tag} · {final_note}" if final_note else trust_tag
                 return self.build_result(
                     status="ok",
                     slots=default_slots,
                     slots_by_date=slots_by_date,
-                    note=final_note,
+                    note=note_out,
                 )
 
             return self.build_result(
