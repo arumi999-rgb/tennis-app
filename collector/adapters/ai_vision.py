@@ -195,6 +195,7 @@ class AiVisionAdapter(BaseAdapter):
         is_changwon_booking = "changwon.go.kr/booking" in site_url
         is_jinju_siseol = "jjsiseol.or.kr" in site_url
         is_wjpsc = "wjpsc.or.kr" in site_url
+        is_daegu_dssiseol = "yeyak.dssiseol.or.kr" in site_url
         api_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
         if sync_playwright is None:
@@ -336,6 +337,107 @@ class AiVisionAdapter(BaseAdapter):
                             if ai_res.get("status") == "ok" and ai_res.get("slots"):
                                 slots_by_date[ds] = ai_res["slots"][:24]
                                 final_note = f"🤖 AI 확인 ({ds}): {ai_res.get('note') or '시간표 추출 완료'}"
+                elif is_daegu_dssiseol:
+                    # 대구 달성군시설관리공단 (화원·다사매곡·현풍):
+                    # 날짜 입력 -> '예약현황' 팝업 열기 -> 1차 시설 드롭다운 & 2차 코트 드롭다운 선택 -> '검색' -> 9개 회차 표 추출!
+                    fac_label = self.config.get("facility_label", "")
+                    court_label = self.config.get("court_label", "")
+                    page.goto(site_url, wait_until="networkidle", timeout=28000)
+                    page.wait_for_timeout(1200)
+
+                    for offset in (0, 1, 2):
+                        target_date = now + timedelta(days=offset)
+                        ds = target_date.strftime("%Y-%m-%d")
+                        # 메인 화면 날짜 입력란에 YYYY-MM-DD 설정
+                        page.evaluate("""(ds) => {
+                            const inputs = Array.from(document.querySelectorAll('input[type="text"], input[type="date"]'));
+                            for (const inp of inputs) {
+                                const ph = (inp.placeholder || '') + (inp.id || '') + (inp.name || '') + (inp.title || '');
+                                if (/date|day|cal|예약일|날짜/i.test(ph) || /^\d{4}-\d{2}-\d{2}$/.test(inp.value || '')) {
+                                    inp.value = ds;
+                                    inp.dispatchEvent(new Event('input', { bubbles: true }));
+                                    inp.dispatchEvent(new Event('change', { bubbles: true }));
+                                    break;
+                                }
+                            }
+                        }""", ds)
+                        page.wait_for_timeout(400)
+
+                        popup = None
+                        try:
+                            with context.expect_page(timeout=8000) as popup_info:
+                                status_btn = page.locator("a:has-text('예약현황'), button:has-text('예약현황')")
+                                if status_btn.count() > 0:
+                                    status_btn.first.click(timeout=3000)
+                            popup = popup_info.value
+                            popup.wait_for_load_state("networkidle", timeout=15000)
+                            popup.wait_for_timeout(800)
+
+                            # 팝업 상단 1차·2차 드롭다운 선택 후 검색 클릭
+                            popup.evaluate("""([fac, court]) => {
+                                const sels = Array.from(document.querySelectorAll('select'));
+                                if (sels[0] && fac) {
+                                    const opt = Array.from(sels[0].options).find(o => (o.text || '').includes(fac));
+                                    if (opt) {
+                                        sels[0].value = opt.value;
+                                        sels[0].dispatchEvent(new Event('change', { bubbles: true }));
+                                    }
+                                }
+                            }""", [fac_label, court_label])
+                            popup.wait_for_timeout(800)
+
+                            popup.evaluate("""(court) => {
+                                const sels = Array.from(document.querySelectorAll('select'));
+                                if (sels[1] && court) {
+                                    const opt = Array.from(sels[1].options).find(o => (o.text || '').trim() === court || (o.text || '').includes(court));
+                                    if (opt) {
+                                        sels[1].value = opt.value;
+                                        sels[1].dispatchEvent(new Event('change', { bubbles: true }));
+                                    }
+                                }
+                            }""", court_label)
+                            popup.wait_for_timeout(400)
+
+                            search_btn = popup.locator("button:has-text('검색'), a:has-text('검색'), input[value='검색']")
+                            if search_btn.count() > 0:
+                                search_btn.first.click(timeout=3000)
+                                popup.wait_for_timeout(1200)
+
+                            # 팝업 표 추출: '예약가능'일 때만 open=True (예약불가 및 마스킹 예약자명은 False!)
+                            rows = popup.evaluate("""() => {
+                                return Array.from(document.querySelectorAll('table tr'))
+                                    .filter(tr => !tr.querySelector('table'))
+                                    .map(tr => Array.from(tr.children).map(td => (td.innerText || '').trim()));
+                            }""")
+                            day_slots = []
+                            seen_t = set()
+                            for cols in rows:
+                                row_text = " | ".join(cols)
+                                m = TIME_RANGE_RE.search(row_text)
+                                if not m:
+                                    continue
+                                t_label = m.group(1).replace(" ", "")
+                                if t_label in seen_t:
+                                    continue
+                                seen_t.add(t_label)
+                                is_open = "예약가능" in row_text
+                                day_slots.append({
+                                    "time": t_label,
+                                    "period": classify_period(t_label),
+                                    "open": is_open,
+                                })
+                            if day_slots:
+                                slots_by_date[ds] = day_slots
+                                open_cnt = sum(1 for s in day_slots if s["open"])
+                                final_note = f"달성군시설관리공단 정밀 수집 완료 ({ds} 가능 {open_cnt}건 / 전체 {len(day_slots)}건)"
+                        except Exception:
+                            pass
+                        finally:
+                            if popup:
+                                try:
+                                    popup.close()
+                                except Exception:
+                                    pass
                 else:
                     # 함안 등 기타 사이트: 기존 AI 눈 + 3일치 수집
                     page.goto(self.config["url"], wait_until="networkidle", timeout=28000)

@@ -398,7 +398,8 @@
     const REGION_META = {
       '창원': { subtitle: '창원시립(8) · 3·15 · 우산동 문화공원', accent: 'from-emerald-700 to-teal-700', emoji: '🏟️' },
       '진주': { subtitle: '진주종합경기장 · 남가람(7) · 신안동(3)', accent: 'from-teal-700 to-cyan-700', emoji: '🌿' },
-      '함안': { subtitle: '함안스포츠클럽 · 동호회 일정', accent: 'from-emerald-800 to-lime-700', emoji: '🎾' }
+      '함안': { subtitle: '함안스포츠클럽 · 동호회 일정', accent: 'from-emerald-800 to-lime-700', emoji: '🎾' },
+      '대구': { subtitle: '화원(실내3·실외7) · 다사매곡(5) · 현풍(3)', accent: 'from-blue-700 to-teal-700', emoji: '🏙️' }
     };
 
     const STORAGE_KEY = 'gn_tennis_app_v1';
@@ -745,7 +746,7 @@
 
     // LEVEL 1: REGION SUMMARY CARDS
     function renderLevel1Regions() {
-      const regionOrder = ['창원', '진주', '함안'];
+      const regionOrder = ['창원', '진주', '대구', '함안'];
       const extraRegions = Array.from(new Set(state.venues.map(v => v.region))).filter(r => !regionOrder.includes(r));
       const allRegions = [...regionOrder, ...extraRegions];
 

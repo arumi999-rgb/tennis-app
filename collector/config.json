@@ -1,5 +1,5 @@
 {
-  "app_name": "경남 테니스 알리미 (진주 11 + 창원 12 + 함안 1 = 24코트)",
+  "app_name": "경남·대구 테니스 알리미 (창원12 + 진주11 + 대구18 + 함안1)",
   "target_regions": [
     "창원",
     "진주",
@@ -225,12 +225,201 @@
       "enabled": true
     },
     {
-      "id": "custom-1796533844308",
-      "name": "화원테니스장",
+      "id": "dg-hwawon-in-1",
+      "name": "화원 실내테니스장 1번",
       "region": "대구",
       "category": "실내·사설",
       "adapter": "ai_vision",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실내테니스장",
+      "court_label": "1번(실내)",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-in-2",
+      "name": "화원 실내테니스장 2번",
+      "region": "대구",
+      "category": "실내·사설",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실내테니스장",
+      "court_label": "2번(실내)",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-in-3",
+      "name": "화원 실내테니스장 3번",
+      "region": "대구",
+      "category": "실내·사설",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실내테니스장",
+      "court_label": "3번(실내)",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-1",
+      "name": "화원 실외테니스장 1번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "1번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-2",
+      "name": "화원 실외테니스장 2번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "2번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-3",
+      "name": "화원 실외테니스장 3번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "3번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-4",
+      "name": "화원 실외테니스장 4번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "4번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-5",
+      "name": "화원 실외테니스장 5번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "5번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-6",
+      "name": "화원 실외테니스장 6번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "6번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hwawon-out-7",
+      "name": "화원 실외테니스장 7번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
+      "facility_label": "화원 실외테니스장",
+      "court_label": "7번",
+      "enabled": true
+    },
+    {
+      "id": "dg-dasa-1",
+      "name": "다사매곡테니스장 1번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
+      "facility_label": "다사매곡테니스장",
+      "court_label": "1번",
+      "enabled": true
+    },
+    {
+      "id": "dg-dasa-2",
+      "name": "다사매곡테니스장 2번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
+      "facility_label": "다사매곡테니스장",
+      "court_label": "2번",
+      "enabled": true
+    },
+    {
+      "id": "dg-dasa-3",
+      "name": "다사매곡테니스장 3번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
+      "facility_label": "다사매곡테니스장",
+      "court_label": "3번",
+      "enabled": true
+    },
+    {
+      "id": "dg-dasa-4",
+      "name": "다사매곡테니스장 4번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
+      "facility_label": "다사매곡테니스장",
+      "court_label": "4번",
+      "enabled": true
+    },
+    {
+      "id": "dg-dasa-5",
+      "name": "다사매곡테니스장 5번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
+      "facility_label": "다사매곡테니스장",
+      "court_label": "5번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hyeonpung-1",
+      "name": "현풍테니스장 1번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
+      "facility_label": "현풍테니스장",
+      "court_label": "1번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hyeonpung-2",
+      "name": "현풍테니스장 2번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
+      "facility_label": "현풍테니스장",
+      "court_label": "2번",
+      "enabled": true
+    },
+    {
+      "id": "dg-hyeonpung-3",
+      "name": "현풍테니스장 3번",
+      "region": "대구",
+      "category": "공공",
+      "adapter": "ai_vision",
+      "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
+      "facility_label": "현풍테니스장",
+      "court_label": "3번",
       "enabled": true
     }
   ]
