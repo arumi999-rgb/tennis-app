@@ -170,17 +170,35 @@ class AiVisionAdapter(BaseAdapter):
                 page.goto(self.config["url"], wait_until="networkidle", timeout=28000)
                 page.wait_for_timeout(1800)
 
-                has_time = page.evaluate("""() => /\\d{1,2}:\\d{2}\\s*[~\\-]\\s*\\d{1,2}:\\d{2}/.test(document.body.innerText || '')""")
+                has_time = page.evaluate("""() => /\d{1,2}:\d{2}\s*[~\-]\s*\d{1,2}:\d{2}/.test(document.body.innerText || '')""")
                 if not has_time:
-                    for btn_label in ["예약하기", "대관신청", "예약현황", "일정확인"]:
-                        loc = page.locator(f"a:has-text('{btn_label}'), button:has-text('{btn_label}')")
-                        if loc.count() > 0:
-                            try:
-                                loc.first.click(timeout=3000)
-                                page.wait_for_timeout(2000)
-                                break
-                            except Exception:
-                                pass
+                    # 1) 창원시립처럼 여러 코트 카드가 있는 경우 '실내테니스장 1번코트' 등 테니스 카드의 예약하기 우선 클릭
+                    clicked_card = page.evaluate("""() => {
+                        const keywords = ['실내테니스장 1번코트', '실내테니스장', '테니스장', '야외경기장'];
+                        const btns = Array.from(document.querySelectorAll('a, button')).filter(el => (el.innerText || '').includes('예약하기'));
+                        for (const kw of keywords) {
+                            for (const btn of btns) {
+                                const card = btn.closest('li, article, .card, .box, div');
+                                if (card && (card.innerText || '').includes(kw)) {
+                                    btn.click();
+                                    return true;
+                                }
+                            }
+                        }
+                        return false;
+                    }""")
+                    if clicked_card:
+                        page.wait_for_timeout(2600)
+                    else:
+                        for btn_label in ["예약하기", "대관신청", "예약현황", "일정확인"]:
+                            loc = page.locator(f"a:has-text('{btn_label}'), button:has-text('{btn_label}')")
+                            if loc.count() > 0:
+                                try:
+                                    loc.first.click(timeout=3000)
+                                    page.wait_for_timeout(2200)
+                                    break
+                                except Exception:
+                                    pass
 
                 slots_by_date = {}
                 final_note = ""
