@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:01:59",
+  "updated_at": "2026-12-25 02:14:59",
   "mode": "live",
   "collect_days": 30,
   "count": 42,
@@ -10,749 +10,18 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2026-12-24 18:57:39",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:10:55",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-25": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-26": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-27": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-31": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ]
-      },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "slots_by_date": {},
+      "note": "진주 수집 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "jj-namgaram-in1",
@@ -760,7 +29,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%8B%A4%EB%82%B41/",
-      "checked_at": "2026-12-24 18:57:32",
+      "checked_at": "2026-12-25 02:10:41",
       "status": "ok",
       "slots": [
         {
@@ -801,7 +70,7 @@
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
@@ -831,12 +100,12 @@
         {
           "time": "19:00~20:00",
           "period": "야간",
-          "open": true
+          "open": false
         },
         {
           "time": "20:00~21:00",
           "period": "야간",
-          "open": true
+          "open": false
         },
         {
           "time": "21:00~21:30",
@@ -845,88 +114,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": true
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -1502,7 +689,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram-in2",
@@ -1510,7 +697,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%8B%A4%EB%82%B42/",
-      "checked_at": "2026-12-24 18:57:32",
+      "checked_at": "2026-12-25 02:10:41",
       "status": "ok",
       "slots": [
         {
@@ -1551,7 +738,7 @@
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
@@ -1591,92 +778,10 @@
         {
           "time": "21:00~21:30",
           "period": "야간",
-          "open": false
+          "open": true
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": false
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -2252,7 +1357,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram",
@@ -2260,13 +1365,13 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2026-12-24 18:57:32",
+      "checked_at": "2026-12-25 02:10:41",
       "status": "ok",
       "slots": [
         {
           "time": "06:00~07:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "07:00~08:00",
@@ -2291,42 +1396,42 @@
         {
           "time": "11:00~12:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "18:00~19:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "19:00~20:00",
@@ -2345,88 +1450,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": true
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -2441,17 +1464,17 @@
           {
             "time": "08:00~09:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "09:00~10:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "10:00~11:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "11:00~12:00",
@@ -3002,7 +2025,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram-out7",
@@ -3010,58 +2033,58 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B87/",
-      "checked_at": "2026-12-24 18:57:48",
+      "checked_at": "2026-12-25 02:10:56",
       "status": "ok",
       "slots": [
         {
           "time": "06:00~07:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "07:00~08:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "08:00~09:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "09:00~10:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "10:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~12:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
@@ -3095,88 +2118,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": true
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -3752,7 +2693,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram-jg1",
@@ -3760,7 +2701,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC1/",
-      "checked_at": "2026-12-24 18:57:48",
+      "checked_at": "2026-12-25 02:10:55",
       "status": "ok",
       "slots": [
         {
@@ -3776,7 +2717,7 @@
         {
           "time": "08:00~09:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "09:00~10:00",
@@ -3796,12 +2737,12 @@
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
@@ -3821,7 +2762,7 @@
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "18:00~19:00",
@@ -3831,7 +2772,7 @@
         {
           "time": "19:00~20:00",
           "period": "야간",
-          "open": true
+          "open": false
         },
         {
           "time": "20:00~21:00",
@@ -3845,88 +2786,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": true
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -4502,7 +3361,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram-jg3",
@@ -4510,7 +3369,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC3/",
-      "checked_at": "2026-12-24 18:57:48",
+      "checked_at": "2026-12-25 02:10:55",
       "status": "ok",
       "slots": [
         {
@@ -4546,22 +3405,22 @@
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
@@ -4595,88 +3454,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": false
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -5252,7 +4029,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-namgaram-jg4",
@@ -5260,7 +4037,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC4/",
-      "checked_at": "2026-12-24 18:57:55",
+      "checked_at": "2026-12-25 02:11:09",
       "status": "ok",
       "slots": [
         {
@@ -5296,37 +4073,37 @@
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "18:00~19:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "19:00~20:00",
@@ -5345,88 +4122,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": false
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -6002,7 +4697,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-sinan-3",
@@ -6010,173 +4705,91 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B03/",
-      "checked_at": "2026-12-24 18:58:04",
+      "checked_at": "2026-12-25 02:11:12",
       "status": "ok",
       "slots": [
         {
           "time": "06:00~07:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "07:00~08:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "08:00~09:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "09:00~10:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "10:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~12:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "18:00~19:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "19:00~20:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "20:00~21:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "21:00~21:30",
           "period": "야간",
-          "open": false
+          "open": true
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": false
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -6752,7 +5365,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-sinan-6",
@@ -6760,63 +5373,63 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B06/",
-      "checked_at": "2026-12-24 18:58:05",
+      "checked_at": "2026-12-25 02:11:10",
       "status": "ok",
       "slots": [
         {
           "time": "06:00~07:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "07:00~08:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "08:00~09:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "09:00~10:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "10:00~11:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "11:00~12:00",
           "period": "오전",
-          "open": false
+          "open": true
         },
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "17:00~18:00",
@@ -6826,12 +5439,12 @@
         {
           "time": "18:00~19:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "19:00~20:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "20:00~21:00",
@@ -6845,88 +5458,6 @@
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": true
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -7502,7 +6033,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "jj-sinan-7",
@@ -7510,7 +6041,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B07/",
-      "checked_at": "2026-12-24 18:58:05",
+      "checked_at": "2026-12-25 02:11:12",
       "status": "ok",
       "slots": [
         {
@@ -7546,137 +6077,55 @@
         {
           "time": "12:00~13:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "13:00~14:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "14:00~15:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "15:00~16:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "16:00~17:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "17:00~18:00",
           "period": "오후",
-          "open": false
+          "open": true
         },
         {
           "time": "18:00~19:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "19:00~20:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "20:00~21:00",
           "period": "야간",
-          "open": false
+          "open": true
         },
         {
           "time": "21:00~21:30",
           "period": "야간",
-          "open": false
+          "open": true
         }
       ],
       "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~21:30",
-            "period": "야간",
-            "open": false
-          }
-        ],
         "2026-12-25": [
           {
             "time": "06:00~07:00",
@@ -8252,7 +6701,7 @@
           }
         ]
       },
-      "note": "✅ 진주 전용 수집 (8일 완료)"
+      "note": "✅ 진주 전용 수집 (7일 완료)"
     },
     {
       "id": "cw-city",
@@ -8260,525 +6709,18 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcf85648-f927-409a-8875-58ef6af1dd35",
-      "checked_at": "2026-12-24 18:58:30",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:11:38",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-25": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          }
-        ],
-        "2026-12-26": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-27": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          }
-        ],
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (6일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-indoor-2",
@@ -8786,525 +6728,18 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=3273b8a7-3d4a-478d-aa95-23718d6df2d1",
-      "checked_at": "2026-12-24 18:58:39",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:11:38",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-25": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          }
-        ],
-        "2026-12-26": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-27": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          }
-        ],
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (6일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-6",
@@ -9312,339 +6747,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcd9e3c5-dbb2-4ba9-a558-41cbbca0b58f",
-      "checked_at": "2026-12-24 18:58:39",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:11:40",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-7",
@@ -9652,339 +6766,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=e6fe699b-67e9-4ca9-8918-2382544df0e3",
-      "checked_at": "2026-12-24 18:58:39",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:11:40",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-8",
@@ -9992,339 +6785,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=60b42d3e-e24f-4827-b93b-987d2f25a9df",
-      "checked_at": "2026-12-24 18:59:04",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:06",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-9",
@@ -10332,339 +6804,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=ba9a69b4-e655-46b2-88c2-0205e21af9bd",
-      "checked_at": "2026-12-24 18:59:13",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:06",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": false
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-10",
@@ -10672,339 +6823,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=93f99160-30b0-4bd0-9eff-03d9f3a31b50",
-      "checked_at": "2026-12-24 18:59:14",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:08",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "09:00~10:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "10:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~12:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "12:00~13:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "13:00~14:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "14:00~15:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "15:00~16:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "16:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~18:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "18:00~19:00",
-          "period": "야간",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": false
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "09:00~10:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "10:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~12:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "12:00~13:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "13:00~14:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "14:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~16:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "16:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~18:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "18:00~19:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-outdoor-11",
@@ -11012,139 +6842,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=55600505-63c8-4ea8-a756-8d8477beb5c5",
-      "checked_at": "2026-12-24 18:59:14",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:09",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "06:00~07:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "07:00~08:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "08:00~09:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "19:00~20:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "20:00~21:00",
-          "period": "야간",
-          "open": false
-        },
-        {
-          "time": "21:00~22:00",
-          "period": "야간",
-          "open": false
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-28": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": true
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "06:00~07:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "07:00~08:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "08:00~09:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "19:00~20:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "20:00~21:00",
-            "period": "야간",
-            "open": false
-          },
-          {
-            "time": "21:00~22:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원시립 전용 수집 (3일 완료)"
+      "slots_by_date": {},
+      "note": "창원시립 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-315",
@@ -11152,299 +6861,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000047&fcd=T116",
-      "checked_at": "2026-12-24 18:59:24",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:34",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "09:00~11:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "11:00~13:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "13:00~15:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "15:00~17:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "17:00~19:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "19:00~21:00",
-          "period": "야간",
-          "open": false
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-25": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-26": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-27": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-28": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-31": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ]
-      },
-      "note": "✅ 창원 무료코트 전용 수집 (8일 완료)"
+      "slots_by_date": {},
+      "note": "창원 무료코트 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-315-2",
@@ -11452,299 +6880,18 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2026-12-24 18:59:31",
-      "status": "ok",
+      "checked_at": "2026-12-25 02:12:35",
+      "status": "check_needed",
       "slots": [
         {
-          "time": "09:00~11:00",
-          "period": "오전",
-          "open": true
-        },
-        {
-          "time": "11:00~13:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "13:00~15:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "15:00~17:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "17:00~19:00",
-          "period": "오후",
-          "open": true
-        },
-        {
-          "time": "19:00~21:00",
-          "period": "야간",
-          "open": true
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
         }
       ],
-      "slots_by_date": {
-        "2026-12-24": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-25": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-26": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-27": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2026-12-28": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-29": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-30": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2026-12-31": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ]
-      },
-      "note": "✅ 창원 무료코트 전용 수집 (8일 완료)"
+      "slots_by_date": {},
+      "note": "창원 무료코트 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
     },
     {
       "id": "cw-denso",
@@ -11752,7 +6899,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000045&fcd=T109",
-      "checked_at": "2026-12-24 18:59:42",
+      "checked_at": "2026-12-25 02:12:37",
       "status": "check_needed",
       "slots": [
         {
@@ -11771,7 +6918,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000046&fcd=T109",
-      "checked_at": "2026-12-24 18:59:42",
+      "checked_at": "2026-12-25 02:12:37",
       "status": "check_needed",
       "slots": [
         {
@@ -11790,7 +6937,7 @@
       "region": "함안",
       "category": "동호회·클럽",
       "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2026-12-24 18:59:37",
+      "checked_at": "2026-12-25 02:12:45",
       "status": "check_needed",
       "slots": [
         {
@@ -11801,7 +6948,7 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 함안스포츠클럽 메인 화면으로, 테니스장 예약 시간표가 표시되지 않았습니다."
+      "note": "AI 확인 실패 (503 Server Error: Service Unavailable for url: htt)"
     },
     {
       "id": "dg-hwawon-in-1",
@@ -11809,7 +6956,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:00",
+      "checked_at": "2026-12-25 02:13:03",
       "status": "check_needed",
       "slots": [
         {
@@ -11828,7 +6975,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:05",
+      "checked_at": "2026-12-25 02:13:05",
       "status": "check_needed",
       "slots": [
         {
@@ -11847,7 +6994,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:11",
+      "checked_at": "2026-12-25 02:13:05",
       "status": "check_needed",
       "slots": [
         {
@@ -11866,7 +7013,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:11",
+      "checked_at": "2026-12-25 02:13:14",
       "status": "check_needed",
       "slots": [
         {
@@ -11885,7 +7032,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:28",
+      "checked_at": "2026-12-25 02:13:31",
       "status": "check_needed",
       "slots": [
         {
@@ -11904,7 +7051,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:34",
+      "checked_at": "2026-12-25 02:13:34",
       "status": "check_needed",
       "slots": [
         {
@@ -11923,7 +7070,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:39",
+      "checked_at": "2026-12-25 02:13:34",
       "status": "check_needed",
       "slots": [
         {
@@ -11942,7 +7089,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:39",
+      "checked_at": "2026-12-25 02:13:42",
       "status": "check_needed",
       "slots": [
         {
@@ -11961,7 +7108,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:00:57",
+      "checked_at": "2026-12-25 02:14:00",
       "status": "check_needed",
       "slots": [
         {
@@ -11980,7 +7127,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:02",
+      "checked_at": "2026-12-25 02:14:02",
       "status": "check_needed",
       "slots": [
         {
@@ -11999,7 +7146,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:08",
+      "checked_at": "2026-12-25 02:14:02",
       "status": "check_needed",
       "slots": [
         {
@@ -12018,7 +7165,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:08",
+      "checked_at": "2026-12-25 02:14:11",
       "status": "check_needed",
       "slots": [
         {
@@ -12037,7 +7184,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:25",
+      "checked_at": "2026-12-25 02:14:28",
       "status": "check_needed",
       "slots": [
         {
@@ -12056,7 +7203,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:31",
+      "checked_at": "2026-12-25 02:14:30",
       "status": "check_needed",
       "slots": [
         {
@@ -12075,7 +7222,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:36",
+      "checked_at": "2026-12-25 02:14:31",
       "status": "check_needed",
       "slots": [
         {
@@ -12094,7 +7241,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:37",
+      "checked_at": "2026-12-25 02:14:39",
       "status": "check_needed",
       "slots": [
         {
@@ -12113,7 +7260,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:54",
+      "checked_at": "2026-12-25 02:14:56",
       "status": "check_needed",
       "slots": [
         {
@@ -12132,7 +7279,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2026-12-24 19:01:59",
+      "checked_at": "2026-12-25 02:14:59",
       "status": "check_needed",
       "slots": [
         {
