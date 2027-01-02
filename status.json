@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:57:57",
+  "updated_at": "2027-01-02 17:59:50",
   "mode": "live",
   "collect_days": 30,
   "count": 42,
@@ -10,7 +10,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://jjsiseol.or.kr/11430/00001/00004.web",
-      "checked_at": "2027-01-02 10:51:53",
+      "checked_at": "2027-01-02 17:53:48",
       "status": "ok",
       "slots": [
         {
@@ -2564,7 +2564,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%8B%A4%EB%82%B41/",
-      "checked_at": "2027-01-02 10:51:08",
+      "checked_at": "2027-01-02 17:53:03",
       "status": "check_needed",
       "slots": [
         {
@@ -2583,7 +2583,7 @@
       "region": "진주",
       "category": "실내·사설",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%8B%A4%EB%82%B42/",
-      "checked_at": "2027-01-02 10:51:09",
+      "checked_at": "2027-01-02 17:53:03",
       "status": "check_needed",
       "slots": [
         {
@@ -2602,7 +2602,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B83/",
-      "checked_at": "2027-01-02 10:51:08",
+      "checked_at": "2027-01-02 17:53:03",
       "status": "check_needed",
       "slots": [
         {
@@ -2621,7 +2621,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%95%BC%EC%99%B87/",
-      "checked_at": "2027-01-02 10:51:13",
+      "checked_at": "2027-01-02 17:53:07",
       "status": "check_needed",
       "slots": [
         {
@@ -2640,7 +2640,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC1/",
-      "checked_at": "2027-01-02 10:51:13",
+      "checked_at": "2027-01-02 17:53:07",
       "status": "check_needed",
       "slots": [
         {
@@ -2659,7 +2659,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC3/",
-      "checked_at": "2027-01-02 10:51:13",
+      "checked_at": "2027-01-02 17:53:07",
       "status": "check_needed",
       "slots": [
         {
@@ -2678,7 +2678,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EB%82%A8%EA%B0%80%EB%9E%8C%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5/%EC%A0%95%EA%B5%AC4/",
-      "checked_at": "2027-01-02 10:51:17",
+      "checked_at": "2027-01-02 17:53:12",
       "status": "check_needed",
       "slots": [
         {
@@ -2697,7 +2697,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B03/",
-      "checked_at": "2027-01-02 10:51:17",
+      "checked_at": "2027-01-02 17:53:12",
       "status": "check_needed",
       "slots": [
         {
@@ -2716,7 +2716,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B06/",
-      "checked_at": "2027-01-02 10:51:18",
+      "checked_at": "2027-01-02 17:53:12",
       "status": "check_needed",
       "slots": [
         {
@@ -2735,7 +2735,7 @@
       "region": "진주",
       "category": "공공",
       "url": "https://wjpsc.or.kr/%EC%8B%9C%EC%84%A4%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%98%88%EC%95%BD/%EC%8B%A0%EC%95%88%EB%8F%99%EB%B3%B5%ED%95%A9%EC%8A%A4%ED%8F%AC%EC%B8%A0%ED%83%80%EC%9A%B4/%ED%85%8C%EB%8B%88%EC%8A%A4%EC%9E%A5%EC%9D%B8%EC%A1%B07/",
-      "checked_at": "2027-01-02 10:51:22",
+      "checked_at": "2027-01-02 17:53:16",
       "status": "check_needed",
       "slots": [
         {
@@ -2754,7 +2754,7 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcf85648-f927-409a-8875-58ef6af1dd35",
-      "checked_at": "2027-01-02 10:53:08",
+      "checked_at": "2027-01-02 17:55:03",
       "status": "ok",
       "slots": [
         {
@@ -3300,7 +3300,7 @@
       "region": "창원",
       "category": "실내·사설",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=3273b8a7-3d4a-478d-aa95-23718d6df2d1",
-      "checked_at": "2027-01-02 10:53:09",
+      "checked_at": "2027-01-02 17:55:03",
       "status": "ok",
       "slots": [
         {
@@ -3441,12 +3441,12 @@
           {
             "time": "08:00~09:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "09:00~10:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "10:00~11:00",
@@ -3595,12 +3595,12 @@
           {
             "time": "06:00~07:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "07:00~08:00",
             "period": "오전",
-            "open": true
+            "open": false
           },
           {
             "time": "08:00~09:00",
@@ -3846,7 +3846,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=bcd9e3c5-dbb2-4ba9-a558-41cbbca0b58f",
-      "checked_at": "2027-01-02 10:53:12",
+      "checked_at": "2027-01-02 17:55:07",
       "status": "ok",
       "slots": [
         {
@@ -4350,7 +4350,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=e6fe699b-67e9-4ca9-8918-2382544df0e3",
-      "checked_at": "2027-01-02 10:53:44",
+      "checked_at": "2027-01-02 17:55:38",
       "status": "ok",
       "slots": [
         {
@@ -4854,7 +4854,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=60b42d3e-e24f-4827-b93b-987d2f25a9df",
-      "checked_at": "2027-01-02 10:54:59",
+      "checked_at": "2027-01-02 17:56:54",
       "status": "ok",
       "slots": [
         {
@@ -5358,7 +5358,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=ba9a69b4-e655-46b2-88c2-0205e21af9bd",
-      "checked_at": "2027-01-02 10:54:59",
+      "checked_at": "2027-01-02 17:56:54",
       "status": "ok",
       "slots": [
         {
@@ -5862,7 +5862,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=93f99160-30b0-4bd0-9eff-03d9f3a31b50",
-      "checked_at": "2027-01-02 10:55:03",
+      "checked_at": "2027-01-02 17:56:57",
       "status": "ok",
       "slots": [
         {
@@ -6366,7 +6366,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://sisulreserve.cwsisul.or.kr/sisulr/rental/3c28e368-21bf-437a-b51a-77a42fc9fbc3/facility/reservation2/4e733524-1ba1-4eb9-9dfa-27857deaa8a7?itemUid=55600505-63c8-4ea8-a756-8d8477beb5c5",
-      "checked_at": "2027-01-02 10:55:34",
+      "checked_at": "2027-01-02 17:57:29",
       "status": "ok",
       "slots": [
         {
@@ -6570,7 +6570,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000047&fcd=T116",
-      "checked_at": "2027-01-02 10:55:28",
+      "checked_at": "2027-01-02 17:57:22",
       "status": "check_needed",
       "slots": [
         {
@@ -6589,7 +6589,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10156.web?amode=view&expId=EX000048&fcd=T116",
-      "checked_at": "2027-01-02 10:55:28",
+      "checked_at": "2027-01-02 17:57:22",
       "status": "check_needed",
       "slots": [
         {
@@ -6608,7 +6608,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000045&fcd=T109",
-      "checked_at": "2027-01-02 10:55:32",
+      "checked_at": "2027-01-02 17:57:26",
       "status": "check_needed",
       "slots": [
         {
@@ -6627,467 +6627,7 @@
       "region": "창원",
       "category": "공공",
       "url": "https://www.changwon.go.kr/booking/10032/10085/10104.web?amode=view&expId=EX000046&fcd=T109",
-      "checked_at": "2027-01-02 10:56:03",
-      "status": "ok",
-      "slots": [
-        {
-          "time": "09:00~11:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "11:00~13:00",
-          "period": "오전",
-          "open": false
-        },
-        {
-          "time": "13:00~15:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "15:00~17:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "17:00~19:00",
-          "period": "오후",
-          "open": false
-        },
-        {
-          "time": "19:00~21:00",
-          "period": "야간",
-          "open": true
-        }
-      ],
-      "slots_by_date": {
-        "2027-01-03": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2027-01-04": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-05": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-06": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-07": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-08": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-09": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-10": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": false
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2027-01-11": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-12": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-13": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ],
-        "2027-01-14": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": false
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": true
-          }
-        ],
-        "2027-01-15": [
-          {
-            "time": "09:00~11:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "11:00~13:00",
-            "period": "오전",
-            "open": true
-          },
-          {
-            "time": "13:00~15:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "15:00~17:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "17:00~19:00",
-            "period": "오후",
-            "open": true
-          },
-          {
-            "time": "19:00~21:00",
-            "period": "야간",
-            "open": false
-          }
-        ]
-      },
-      "note": "✅ 창원 무료코트 전용 수집 (13일 완료)"
-    },
-    {
-      "id": "ha-sportsclub",
-      "name": "함안스포츠클럽 테니스",
-      "region": "함안",
-      "category": "동호회·클럽",
-      "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
-      "checked_at": "2027-01-02 10:55:40",
+      "checked_at": "2027-01-02 17:57:51",
       "status": "check_needed",
       "slots": [
         {
@@ -7098,7 +6638,26 @@
         }
       ],
       "slots_by_date": {},
-      "note": "🤖 테니스장 예약 시간표가 보이지 않고 메인 페이지 화면만 표시됨"
+      "note": "창원 무료코트 오류 (Page.goto: Timeout 28000ms exceeded.\nCall log:\n  -)"
+    },
+    {
+      "id": "ha-sportsclub",
+      "name": "함안스포츠클럽 테니스",
+      "region": "함안",
+      "category": "동호회·클럽",
+      "url": "https://sportsclub.sports.or.kr/club/gyeongnam-haman",
+      "checked_at": "2027-01-02 17:57:35",
+      "status": "check_needed",
+      "slots": [
+        {
+          "time": "직접 확인",
+          "period": "전체",
+          "open": false,
+          "checkOnly": true
+        }
+      ],
+      "slots_by_date": {},
+      "note": "🤖 테니스장 예약 시간표가 보이지 않고 메인 홈페이지 화면만 표시됩니다."
     },
     {
       "id": "dg-hwawon-in-1",
@@ -7106,7 +6665,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:00",
+      "checked_at": "2027-01-02 17:57:54",
       "status": "check_needed",
       "slots": [
         {
@@ -7125,7 +6684,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:03",
+      "checked_at": "2027-01-02 17:57:57",
       "status": "check_needed",
       "slots": [
         {
@@ -7144,7 +6703,7 @@
       "region": "대구",
       "category": "실내·사설",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:09",
+      "checked_at": "2027-01-02 17:58:03",
       "status": "check_needed",
       "slots": [
         {
@@ -7163,7 +6722,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:29",
+      "checked_at": "2027-01-02 17:58:19",
       "status": "check_needed",
       "slots": [
         {
@@ -7182,7 +6741,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:31",
+      "checked_at": "2027-01-02 17:58:22",
       "status": "check_needed",
       "slots": [
         {
@@ -7201,7 +6760,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:32",
+      "checked_at": "2027-01-02 17:58:25",
       "status": "check_needed",
       "slots": [
         {
@@ -7220,7 +6779,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:37",
+      "checked_at": "2027-01-02 17:58:32",
       "status": "check_needed",
       "slots": [
         {
@@ -7239,7 +6798,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:56:57",
+      "checked_at": "2027-01-02 17:58:47",
       "status": "check_needed",
       "slots": [
         {
@@ -7258,7 +6817,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:00",
+      "checked_at": "2027-01-02 17:58:51",
       "status": "check_needed",
       "slots": [
         {
@@ -7277,7 +6836,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004895&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:00",
+      "checked_at": "2027-01-02 17:58:54",
       "status": "check_needed",
       "slots": [
         {
@@ -7296,7 +6855,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:06",
+      "checked_at": "2027-01-02 17:59:00",
       "status": "check_needed",
       "slots": [
         {
@@ -7315,7 +6874,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:26",
+      "checked_at": "2027-01-02 17:59:16",
       "status": "check_needed",
       "slots": [
         {
@@ -7334,7 +6893,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:28",
+      "checked_at": "2027-01-02 17:59:19",
       "status": "check_needed",
       "slots": [
         {
@@ -7353,7 +6912,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:29",
+      "checked_at": "2027-01-02 17:59:22",
       "status": "check_needed",
       "slots": [
         {
@@ -7372,7 +6931,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004890&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:34",
+      "checked_at": "2027-01-02 17:59:28",
       "status": "check_needed",
       "slots": [
         {
@@ -7391,7 +6950,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:54",
+      "checked_at": "2027-01-02 17:59:44",
       "status": "check_needed",
       "slots": [
         {
@@ -7410,7 +6969,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:57",
+      "checked_at": "2027-01-02 17:59:47",
       "status": "check_needed",
       "slots": [
         {
@@ -7429,7 +6988,7 @@
       "region": "대구",
       "category": "공공",
       "url": "https://yeyak.dssiseol.or.kr/index.do?menu_id=00004885&servletPath=%2Findex.do",
-      "checked_at": "2027-01-02 10:57:57",
+      "checked_at": "2027-01-02 17:59:50",
       "status": "check_needed",
       "slots": [
         {
